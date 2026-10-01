@@ -1,0 +1,692 @@
+# Norwegian Nynorsk translation for boatswain.
+# Copyright (C) 2026 boatswain's COPYRIGHT HOLDER
+# This file is distributed under the same license as the boatswain package.
+# Roy-Magne Mo <rmo@sunnmore.net>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: boatswain main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/boatswain/issues\n"
+"POT-Creation-Date: 2026-09-18 20:15+0000\n"
+"PO-Revision-Date: 2026-10-01 13:00+0200\n"
+"Last-Translator: Roy-Magne Mo <rmo@sunnmore.net>\n"
+"Language-Team: Norwegian Nynorsk <nn@li.org>\n"
+"Language: nn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/com.feaneron.Boatswain.desktop.in.in:2
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:6
+msgid "Boatswain"
+msgstr "Boatswain"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/com.feaneron.Boatswain.desktop.in.in:10
+msgid "stream deck;streaming;deck;elgato;"
+msgstr "stream deck;streaming;deck;elgato;strøyming;"
+
+#: data/com.feaneron.Boatswain.gschema.xml:7
+#: data/com.feaneron.Boatswain.gschema.xml:8
+msgid "Restore token for the desktop controller"
+msgstr "Gjenopprettingstoken for skrivebordskontrollen"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:12
+msgid "Control your Elgato Stream Decks"
+msgstr "Styr Elgato Stream Deck-einingane dine"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:14
+msgid "Boatswain allows you to control Elgato Stream Deck devices."
+msgstr "Boatswain lèt deg styre Elgato Stream Deck-einingar."
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:15
+msgid "With Boatswain you will be able to:"
+msgstr "Med Boatswain vil du kunne:"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:17
+msgid "Organize your actions in pages and profiles"
+msgstr "Organiser handlingane dine i sider og profilar"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:18
+msgid "Set custom icons to actions"
+msgstr "Set eigne ikon på handlingar"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:19
+msgid "Control your music player"
+msgstr "Styr musikkspelaren din"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:20
+msgid "Play sound effects during your streams"
+msgstr "Spel av lydeffektar under strøyminga di"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:21
+msgid ""
+"Control OBS Studio using Stream Deck (requires the obs-websocket extension)"
+msgstr "Styr OBS Studio med Stream Deck (krev utvidinga obs-websocket)"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:22
+msgid "Send network requests"
+msgstr "Send nettverksførespurnader"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:23
+msgid "Keep track of your gaming score"
+msgstr "Hald oversikt over poenga dine i spel"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:24
+msgid "Open files and launch applications"
+msgstr "Opne filer og start program"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:28
+msgid "Georges Basile Stavracas Neto"
+msgstr "Georges Basile Stavracas Neto"
+
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Elgato translates their product names on your locale.
+#.
+#: lib/devices/elgato/elgato-stream-deck-mini.c:223
+msgid "Elgato Stream Deck Mini"
+msgstr "Elgato Stream Deck Mini"
+
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Elgato translates their product names on your locale.
+#.
+#: lib/devices/elgato/elgato-stream-deck-mk2.c:73
+msgid "Elgato Stream Deck MK.2"
+msgstr "Elgato Stream Deck MK.2"
+
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Elgato translates their product names on your locale.
+#.
+#: lib/devices/elgato/elgato-stream-deck-neo.c:72
+msgid "Elgato Stream Deck Neo"
+msgstr "Elgato Stream Deck Neo"
+
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Elgato translates their product names on your locale.
+#.
+#: lib/devices/elgato/elgato-stream-deck-original.c:250
+#: lib/devices/elgato/elgato-stream-deck-original-v2.c:73
+msgid "Elgato Stream Deck"
+msgstr "Elgato Stream Deck"
+
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Elgato translates their product names on your locale.
+#.
+#: lib/devices/elgato/elgato-stream-deck-pedal.c:92
+msgid "Elgato Stream Deck Pedal"
+msgstr "Elgato Stream Deck Pedal"
+
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Elgato translates their product names on your locale.
+#.
+#: lib/devices/elgato/elgato-stream-deck-plus.c:384
+msgid "Elgato Stream Deck Plus"
+msgstr "Elgato Stream Deck Plus"
+
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Elgato translates their product names on your locale.
+#.
+#: lib/devices/elgato/elgato-stream-deck-xl.c:73
+msgid "Elgato Stream Deck XL"
+msgstr "Elgato Stream Deck XL"
+
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Razer translates their product names on your locale.
+#.
+#: lib/devices/loupedeck/razer-stream-controller-x.c:168
+msgid "Razer Stream Controller X"
+msgstr "Razer Stream Controller X"
+
+#: lib/devices/mock/mock-device.c:108
+msgid "Feaneron Hangar Mild"
+msgstr "Feaneron Hangar Mild"
+
+#: lib/devices/mock/mock-device.c:125
+msgid "Feaneron Hangar XL"
+msgstr "Feaneron Hangar XL"
+
+#: lib/bs-device.c:314
+msgid "Default"
+msgstr "Standard"
+
+#: lib/bs-profile.c:185
+msgid "Unnamed profile"
+msgstr "Profil utan namn"
+
+#: src/bs-application.c:48
+msgid "Enable debug messages"
+msgstr "Slå på feilsøkingsmeldingar"
+
+#: src/bs-application.c:85
+#, c-format
+msgid "Connected to %d device"
+msgid_plural "Connected to %d devices"
+msgstr[0] "Kopla til %d eining"
+msgstr[1] "Kopla til %d einingar"
+
+#: src/bs-application.c:137
+msgid ""
+"Boatswain needs to run in background to detect and execute Stream Deck "
+"actions."
+msgstr ""
+"Boatswain må køyre i bakgrunnen for å oppdage og køyre Stream Deck-"
+"handlingar."
+
+#: src/bs-button-editor.c:297
+msgid "All supported formats"
+msgstr "Alle støtta format"
+
+#: src/bs-button-editor.c:306
+msgid "Select icon"
+msgstr "Vel eit ikon"
+
+#: src/bs-button-editor.c:307
+#: src/plugins/network/network-http-action-prefs.c:147
+msgid "Open"
+msgstr "Opne"
+
+#: src/bs-button-editor.ui:13
+msgid "Button Properties"
+msgstr "Knappeigenskapar"
+
+#: src/bs-button-editor.ui:189
+msgid "Name"
+msgstr "Namn"
+
+#: src/bs-button-editor.ui:196
+msgid "Background Color"
+msgstr "Bakgrunnsfarge"
+
+#: src/bs-button-editor.ui:232 src/bs-touchscreen-slot-editor.ui:63
+msgid "Select Action"
+msgstr "Vel handling"
+
+#: src/bs-button-editor.ui:250 src/bs-touchscreen-slot-editor.ui:81
+msgid "Remove Action"
+msgstr "Fjern handling"
+
+#: src/bs-button-editor.ui:272 src/bs-touchscreen-slot-editor.ui:103
+#: src/plugins/default/default-multi-action-editor.ui:67
+msgid "Actions"
+msgstr "Handlingar"
+
+#: src/bs-device-editor.ui:65
+msgid "Select a button"
+msgstr "Vel ein knapp"
+
+#: src/bs-profile-row.ui:8 src/bs-profile-row.ui:87
+msgid "Rename"
+msgstr "Gje nytt namn"
+
+#: src/bs-profile-row.ui:14
+msgid "Move up"
+msgstr "Flytt opp"
+
+#: src/bs-profile-row.ui:18
+msgid "Move down"
+msgstr "Flytt ned"
+
+#: src/bs-profile-row.ui:24
+msgid "Delete"
+msgstr "Slett"
+
+#. Adwaita
+#: src/bs-touchscreen-background-dialog.c:63
+#: src/bs-touchscreen-background-dialog.ui:44
+msgid "Adwaita"
+msgstr "Adwaita"
+
+#: src/bs-touchscreen-background-dialog.c:64
+msgid "Glass"
+msgstr "Glas"
+
+#: src/bs-touchscreen-background-dialog.c:65
+msgid "Oh Sheet!"
+msgstr "Oh Sheet!"
+
+#: src/bs-touchscreen-background-dialog.c:66
+msgid "Pills"
+msgstr "Piller"
+
+#: src/bs-touchscreen-background-dialog.c:67
+msgid "Swoosh"
+msgstr "Swoosh"
+
+#: src/bs-touchscreen-background-dialog.ui:28
+#: src/bs-touchscreen-background-dialog.ui:29
+msgid "No Background"
+msgstr "Ingen bakgrunn"
+
+#: src/bs-touchscreen-slot-editor.ui:14
+msgid "Touchscreen Properties"
+msgstr "Eigenskapar for berøringsskjermen"
+
+#: src/bs-touchscreen-slot-editor.ui:33
+msgid "Touchscreen"
+msgstr "Berøringsskjerm"
+
+#: src/bs-touchscreen-slot-editor.ui:51 src/bs-touchscreen-slot-editor.ui:58
+msgid "Action"
+msgstr "Handling"
+
+#: src/bs-window.ui:38
+msgid "No Stream Deck Found"
+msgstr "Ingen Stream Deck funnen"
+
+#: src/bs-window.ui:39
+msgid "Plug in a Stream Deck device to use it"
+msgstr "Kople til ei Stream Deck-eining for å bruke ho"
+
+#: src/bs-window.ui:155
+msgid "New profile…"
+msgstr "Ny profil …"
+
+#: src/bs-window.ui:180 src/plugins/default/default-action-factory.c:53
+msgid "Brightness"
+msgstr "Lysstyrke"
+
+#: src/bs-window.ui:216
+msgid "Firmware"
+msgstr "Fastvare"
+
+#: src/bs-window.ui:275
+msgid "_Keyboard Shortcuts"
+msgstr "_Tastatursnarvegar"
+
+#: src/bs-window.ui:279
+msgid "_About Boatswain"
+msgstr "_Om Boatswain"
+
+#: src/bs-window.ui:283
+msgid "_Quit"
+msgstr "_Avslutt"
+
+#: src/shortcuts-dialog.ui:6
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Generelt"
+
+#: src/shortcuts-dialog.ui:9
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Vis snarvegar"
+
+#: src/shortcuts-dialog.ui:15
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Avslutt"
+
+#: src/plugins/default/default-action-factory.c:41
+msgid "Folder"
+msgstr "Mappe"
+
+#: src/plugins/default/default-action-factory.c:47
+msgid "Switch Profile"
+msgstr "Byt profil"
+
+#: src/plugins/default/default-action-factory.c:59
+msgid "Multiple Actions"
+msgstr "Fleire handlingar"
+
+#: src/plugins/default/default-action-factory.c:65
+msgid "Go Up"
+msgstr "Gå opp"
+
+#. Translators: "Constant" as in "Constant value of brightness"
+#: src/plugins/default/default-brightness-action.c:141
+msgid "Constant"
+msgstr "Konstant"
+
+#: src/plugins/default/default-brightness-action.c:142
+msgid "Increase"
+msgstr "Auk"
+
+#: src/plugins/default/default-brightness-action.c:143
+msgid "Decrease"
+msgstr "Senk"
+
+#: src/plugins/default/default-brightness-action.c:146
+msgid "Mode"
+msgstr "Modus"
+
+#: src/plugins/default/default-brightness-action.c:153
+msgid "Value"
+msgstr "Verdi"
+
+#: src/plugins/default/default-multi-action-editor.c:303
+#: src/plugins/default/default-multi-action-row.c:141
+msgid "Delay"
+msgstr "Forseinking"
+
+#: src/plugins/default/default-multi-action-editor.ui:31
+msgid "Add action"
+msgstr "Legg til handling"
+
+#: src/plugins/default/default-multi-action-editor.ui:49
+msgid "Add Action"
+msgstr "Legg til handling"
+
+#: src/plugins/default/default-multi-action-editor.ui:73
+msgid "Others"
+msgstr "Andre"
+
+#: src/plugins/default/default-multi-action-editor.ui:83
+msgid "Settings"
+msgstr "Innstillingar"
+
+#: src/plugins/default/default-switch-profile-action.c:264
+#: src/plugins/default/default.plugin.desktop.in:2
+msgid "Stream Deck"
+msgstr "Stream Deck"
+
+#: src/plugins/default/default-switch-profile-action.c:287
+msgid "Profile"
+msgstr "Profil"
+
+#: src/plugins/desktop/desktop-action-factory.c:38
+#: src/plugins/desktop/desktop-keyboard-shortcut-action.c:277
+msgid "Keyboard Shortcut"
+msgstr "Tastatursnarveg"
+
+#: src/plugins/desktop/desktop-action-factory.c:39
+msgid "Trigger a keyboard shortcut"
+msgstr "Utløys tastatursnarveg"
+
+#: src/plugins/desktop/desktop-shortcut-dialog.ui:7
+msgid "Set Shortcut"
+msgstr "Set snarveg"
+
+#: src/plugins/desktop/desktop-shortcut-dialog.ui:66
+msgid "Press Esc to cancel"
+msgstr "Trykk Esc for å avbryte"
+
+#: src/plugins/desktop/desktop-shortcut-dialog.ui:100
+msgid "_Cancel"
+msgstr "_Avbryt"
+
+#: src/plugins/desktop/desktop-shortcut-dialog.ui:109
+msgid "_Set"
+msgstr "_Set"
+
+#: src/plugins/desktop/desktop.plugin.desktop.in:2
+msgid "Desktop"
+msgstr "Skrivebord"
+
+#: src/plugins/gaming/gaming.js:37
+msgid "Score"
+msgstr "Poengsum"
+
+#: src/plugins/gaming/gaming.js:38
+msgid "Keep track of your score. Reset with a long press."
+msgstr "Hald oversikt over poengsummen din. Nullstill med eit langt trykk."
+
+#: src/plugins/gaming/gaming.plugin.desktop.in:2
+msgid "Gaming"
+msgstr "Spel"
+
+#: src/plugins/gaming/score.js:39
+msgid "score.txt"
+msgstr "score.txt"
+
+#. Restore score
+#: src/plugins/gaming/score.js:352
+msgid "Restore Score"
+msgstr "Gjenopprett poengsummen"
+
+#: src/plugins/gaming/score.js:371
+msgid "Text Color"
+msgstr "Tekstfarge"
+
+#: src/plugins/gaming/score.js:384
+msgid "Save to File"
+msgstr "Lagre til fil"
+
+#: src/plugins/gaming/score.js:385
+msgid ""
+"Save score to a text file. Other apps such as OBS Studio may read from it."
+msgstr ""
+"Lagre poengsummen i ei tekstfil. Andre program, som OBS Studio, kan lese frå"
+" ho."
+
+#: src/plugins/gaming/score.js:394
+#: src/plugins/launcher/launcher-open-file-action.c:213
+#: src/plugins/network/network-http-action-prefs.ui:61
+#: src/plugins/soundboard/soundboard-play-action-prefs.ui:8
+msgid "File"
+msgstr "Fil"
+
+#: src/plugins/gaming/score.js:413
+msgid "Text File (.txt)"
+msgstr "Tekstfil (.txt)"
+
+#: src/plugins/launcher/launcher-action-factory.c:39
+msgid "Launch Application"
+msgstr "Start program"
+
+#: src/plugins/launcher/launcher-action-factory.c:45
+msgid "Open File"
+msgstr "Opne fil"
+
+#: src/plugins/launcher/launcher-action-factory.c:51
+msgid "Open URL"
+msgstr "Opne nettadresse"
+
+#: src/plugins/launcher/launcher-launch-preferences.ui:8
+msgid "Choose Application"
+msgstr "Vel program"
+
+#: src/plugins/launcher/launcher-open-file-action.c:68
+msgid "No file selected"
+msgstr "Inga fil vald"
+
+#: src/plugins/launcher/launcher-open-file-action.c:156
+msgid "Select File"
+msgstr "Vel fil"
+
+#: src/plugins/launcher/launcher-open-url-action.c:108
+msgid "URL"
+msgstr "URL"
+
+#: src/plugins/launcher/launcher.plugin.desktop.in:2
+msgid "Launcher"
+msgstr "Oppstart"
+
+#: src/plugins/network/network-action-factory.c:39
+msgid "HTTP Request"
+msgstr "HTTP-førespurnad"
+
+#: src/plugins/network/network-action-factory.c:40
+msgid "Send GET and POST requests to a webserver"
+msgstr "Send GET- og POST-førespurnader til ein nettenar"
+
+#: src/plugins/network/network-http-action-prefs.c:146
+msgid "Select payload file"
+msgstr "Vel nyttelastfil"
+
+#: src/plugins/network/network-http-action-prefs.ui:14
+msgid "URI"
+msgstr "URI"
+
+#: src/plugins/network/network-http-action-prefs.ui:22
+msgid "Method"
+msgstr "Metode"
+
+#: src/plugins/network/network-http-action-prefs.ui:45
+msgid "Payload source"
+msgstr "Kjelde for nyttelast"
+
+#: src/plugins/network/network-http-action-prefs.ui:82
+msgid "Edit payload"
+msgstr "Rediger nyttelast"
+
+#: src/plugins/network/network-http-action-prefs.ui:99
+msgid "HTTP Request Payload"
+msgstr "Nyttelast for HTTP-førespurnad"
+
+#: src/plugins/network/network.plugin.desktop.in:2
+msgid "Network"
+msgstr "Nettverk"
+
+#: src/plugins/obs-studio/obs-action-factory.c:44
+msgid "Switch Scene"
+msgstr "Byt scene"
+
+#. Translators: "Record" is a verb here
+#: src/plugins/obs-studio/obs-action-factory.c:51
+msgid "Record"
+msgstr "Ta opp"
+
+#. Translators: "Stream" is a verb here
+#: src/plugins/obs-studio/obs-action-factory.c:58
+msgid "Stream"
+msgstr "Strøym"
+
+#: src/plugins/obs-studio/obs-action-factory.c:64
+msgid "Virtual Camera"
+msgstr "Virtuelt kamera"
+
+#: src/plugins/obs-studio/obs-action-factory.c:70
+msgid "Toggle Mute"
+msgstr "Lyd av/på"
+
+#: src/plugins/obs-studio/obs-action-factory.c:76
+msgid "Show / Hide Source"
+msgstr "Vis/gøym kjelde"
+
+#: src/plugins/obs-studio/obs-connection-settings.ui:8
+msgid "Connection Settings"
+msgstr "Tilkoplingsinnstillingar"
+
+#: src/plugins/obs-studio/obs-connection-settings.ui:12
+msgid "Host"
+msgstr "Vert"
+
+#: src/plugins/obs-studio/obs-connection-settings.ui:20
+msgid "Port"
+msgstr "Port"
+
+#: src/plugins/obs-studio/obs-connection-settings.ui:45
+msgid "Password"
+msgstr "Passord"
+
+#: src/plugins/obs-studio/obs-switch-scene-action.c:284
+msgid "Scene"
+msgstr "Scene"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:123
+msgid "Toggle mute"
+msgstr "Lyd av/på"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:124
+msgid "Mute"
+msgstr "Demp"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:125
+msgid "Unmute"
+msgstr "Slå på lyd"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:129
+msgid "Toggle visibility"
+msgstr "Vis/gøym"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:130
+msgid "Hide"
+msgstr "Gøym"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:131
+msgid "Show"
+msgstr "Vis"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:480
+#: src/plugins/soundboard/soundboard-play-action-prefs.ui:22
+msgid "Behavior"
+msgstr "Åtferd"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:491
+msgid "Audio Source"
+msgstr "Lydkjelde"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:493
+msgid "Source"
+msgstr "Kjelde"
+
+#: src/plugins/obs-studio/obs-studio.plugin.desktop.in:2
+msgid "OBS Studio"
+msgstr "OBS Studio"
+
+#: src/plugins/soundboard/soundboard-action-factory.c:40
+msgid "Music Player"
+msgstr "Musikkspelar"
+
+#: src/plugins/soundboard/soundboard-action-factory.c:41
+msgid "Control the active music player"
+msgstr "Styr den aktive musikkspelaren"
+
+#: src/plugins/soundboard/soundboard-action-factory.c:46
+msgid "Play Audio"
+msgstr "Spel av lyd"
+
+#: src/plugins/soundboard/soundboard-mpris-action.c:201
+msgid "Next"
+msgstr "Neste"
+
+#: src/plugins/soundboard/soundboard-mpris-action.c:202
+msgid "Pause"
+msgstr "Pause"
+
+#: src/plugins/soundboard/soundboard-mpris-action.c:203
+msgid "Play"
+msgstr "Spel av"
+
+#: src/plugins/soundboard/soundboard-mpris-action.c:204
+msgid "Previous"
+msgstr "Førre"
+
+#: src/plugins/soundboard/soundboard-mpris-action.c:205
+msgid "Stop"
+msgstr "Stopp"
+
+#: src/plugins/soundboard/soundboard-mpris-action.c:206
+msgid "Play / Pause"
+msgstr "Spel av / pause"
+
+#: src/plugins/soundboard/soundboard-mpris-action.c:209
+msgid "Playback Action"
+msgstr "Avspelingshandling"
+
+#: src/plugins/soundboard/soundboard-play-action-prefs.c:96
+msgid "Audio Files"
+msgstr "Lydfiler"
+
+#: src/plugins/soundboard/soundboard-play-action-prefs.c:103
+msgid "Select audio file"
+msgstr "Vel lydfil"
+
+#: src/plugins/soundboard/soundboard-play-action-prefs.ui:27
+msgid "Play / Stop"
+msgstr "Spel av / stopp"
+
+#: src/plugins/soundboard/soundboard-play-action-prefs.ui:28
+msgid "Play / Overlap"
+msgstr "Spel av / overlapp"
+
+#: src/plugins/soundboard/soundboard-play-action-prefs.ui:29
+msgid "Play / Restart"
+msgstr "Spel av / start på nytt"
+
+#: src/plugins/soundboard/soundboard-play-action-prefs.ui:30
+msgid "Loop / Stop"
+msgstr "Løkke / stopp"
+
+#: src/plugins/soundboard/soundboard-play-action-prefs.ui:31
+msgid "Press & Hold"
+msgstr "Trykk og hald"
+
+#: src/plugins/soundboard/soundboard-play-action-prefs.ui:40
+msgid "Volume"
+msgstr "Lydstyrke"
+
+#: src/plugins/soundboard/soundboard.plugin.desktop.in:2
+msgid "Soundboard"
+msgstr "Lydbrett"
