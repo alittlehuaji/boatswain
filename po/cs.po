@@ -2,29 +2,36 @@
 # Copyright (C) 2023 boatswain's COPYRIGHT HOLDER
 # This file is distributed under the same license as the boatswain package.
 # Daniel Rusek <mail@asciiwolf.com>, 2023.
+# Václav Koterec <kot.va@centrum.cz>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: boatswain main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/boatswain/issues\n"
-"POT-Creation-Date: 2025-04-17 13:00+0000\n"
-"PO-Revision-Date: 2025-04-18 01:52+0200\n"
-"Last-Translator: Daniel Rusek <mail@asciiwolf.com>\n"
+"POT-Creation-Date: 2026-09-18 20:15+0000\n"
+"PO-Revision-Date: 2026-10-14 09:01+0200\n"
+"Last-Translator: Václav Koterec <kot.va@centrum.cz>\n"
 "Language-Team: Czech <gnome-cs-list@gnome.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Poedit 3.6\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2\n"
+"X-Generator: Gtranslator 51.0\n"
+"X-DL-VCS-Web: https://gitlab.gnome.org/World/boatswain\n"
+"X-DL-Lang: cs\n"
+"X-DL-Module: boatswain\n"
+"X-DL-Branch: main\n"
+"X-DL-Domain: po\n"
+"X-DL-State: Translating\n"
 
-#: data/com.feaneron.Boatswain.desktop.in.in:3
+#: data/com.feaneron.Boatswain.desktop.in.in:2
 #: data/com.feaneron.Boatswain.metainfo.xml.in.in:6
 msgid "Boatswain"
 msgstr "Boatswain"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/com.feaneron.Boatswain.desktop.in.in:11
+#: data/com.feaneron.Boatswain.desktop.in.in:10
 msgid "stream deck;streaming;deck;elgato;"
 msgstr "stream deck;streamování;deck;elgato;"
 
@@ -79,11 +86,14 @@ msgstr "Sledovat své herní skóre"
 msgid "Open files and launch applications"
 msgstr "Otevírat soubory a spouštět aplikace"
 
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:28
+msgid "Georges Basile Stavracas Neto"
+msgstr "Georges Basile Stavracas Neto"
+
 #. Translators: this is a product name. In most cases, it is not translated.
 #. * Please verify if Elgato translates their product names on your locale.
 #.
-#: lib/devices/elgato/elgato-stream-deck-mini.c:222
-#| msgid "Stream Deck Mini"
+#: lib/devices/elgato/elgato-stream-deck-mini.c:223
 msgid "Elgato Stream Deck Mini"
 msgstr "Elgato Stream Deck Mini"
 
@@ -91,7 +101,6 @@ msgstr "Elgato Stream Deck Mini"
 #. * Please verify if Elgato translates their product names on your locale.
 #.
 #: lib/devices/elgato/elgato-stream-deck-mk2.c:73
-#| msgid "Stream Deck MK.2"
 msgid "Elgato Stream Deck MK.2"
 msgstr "Elgato Stream Deck MK.2"
 
@@ -99,16 +108,14 @@ msgstr "Elgato Stream Deck MK.2"
 #. * Please verify if Elgato translates their product names on your locale.
 #.
 #: lib/devices/elgato/elgato-stream-deck-neo.c:72
-#| msgid "Stream Deck Neo"
 msgid "Elgato Stream Deck Neo"
 msgstr "Elgato Stream Deck Neo"
 
 #. Translators: this is a product name. In most cases, it is not translated.
 #. * Please verify if Elgato translates their product names on your locale.
 #.
-#: lib/devices/elgato/elgato-stream-deck-original.c:247
+#: lib/devices/elgato/elgato-stream-deck-original.c:250
 #: lib/devices/elgato/elgato-stream-deck-original-v2.c:73
-#| msgid "Stream Deck"
 msgid "Elgato Stream Deck"
 msgstr "Elgato Stream Deck"
 
@@ -116,15 +123,13 @@ msgstr "Elgato Stream Deck"
 #. * Please verify if Elgato translates their product names on your locale.
 #.
 #: lib/devices/elgato/elgato-stream-deck-pedal.c:92
-#| msgid "Stream Deck Pedal"
 msgid "Elgato Stream Deck Pedal"
 msgstr "Elgato Stream Deck Pedal"
 
 #. Translators: this is a product name. In most cases, it is not translated.
 #. * Please verify if Elgato translates their product names on your locale.
 #.
-#: lib/devices/elgato/elgato-stream-deck-plus.c:383
-#| msgid "Stream Deck Pedal"
+#: lib/devices/elgato/elgato-stream-deck-plus.c:384
 msgid "Elgato Stream Deck Plus"
 msgstr "Elgato Stream Deck Plus"
 
@@ -132,12 +137,17 @@ msgstr "Elgato Stream Deck Plus"
 #. * Please verify if Elgato translates their product names on your locale.
 #.
 #: lib/devices/elgato/elgato-stream-deck-xl.c:73
-#| msgid "Stream Deck XL"
 msgid "Elgato Stream Deck XL"
 msgstr "Elgato Stream Deck XL"
 
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Razer translates their product names on your locale.
+#.
+#: lib/devices/loupedeck/razer-stream-controller-x.c:168
+msgid "Razer Stream Controller X"
+msgstr "Razer Stream Controller X"
+
 #: lib/devices/mock/mock-device.c:108
-#| msgid "Feaneron Hangar XL"
 msgid "Feaneron Hangar Mild"
 msgstr "Feaneron Hangar Mild"
 
@@ -145,7 +155,7 @@ msgstr "Feaneron Hangar Mild"
 msgid "Feaneron Hangar XL"
 msgstr "Feaneron Hangar XL"
 
-#: lib/bs-device.c:360
+#: lib/bs-device.c:314
 msgid "Default"
 msgstr "Výchozí"
 
@@ -173,15 +183,15 @@ msgstr ""
 "Boatswain musí běžet na pozadí, aby mohl detekovat a provádět akce Stream "
 "Deck."
 
-#: src/bs-button-editor.c:327
+#: src/bs-button-editor.c:297
 msgid "All supported formats"
 msgstr "Všechny podporované formáty"
 
-#: src/bs-button-editor.c:336
+#: src/bs-button-editor.c:306
 msgid "Select icon"
 msgstr "Vybrat ikonu"
 
-#: src/bs-button-editor.c:337
+#: src/bs-button-editor.c:307
 #: src/plugins/network/network-http-action-prefs.c:147
 msgid "Open"
 msgstr "Otevřít"
@@ -239,19 +249,19 @@ msgstr "Adwaita"
 
 #: src/bs-touchscreen-background-dialog.c:64
 msgid "Glass"
-msgstr ""
+msgstr "Glass"
 
 #: src/bs-touchscreen-background-dialog.c:65
 msgid "Oh Sheet!"
-msgstr ""
+msgstr "Oh Sheet!"
 
 #: src/bs-touchscreen-background-dialog.c:66
 msgid "Pills"
-msgstr ""
+msgstr "Pills"
 
 #: src/bs-touchscreen-background-dialog.c:67
 msgid "Swoosh"
-msgstr ""
+msgstr "Swoosh"
 
 #: src/bs-touchscreen-background-dialog.ui:28
 #: src/bs-touchscreen-background-dialog.ui:29
@@ -302,17 +312,17 @@ msgstr "O _aplikaci Boatswain"
 msgid "_Quit"
 msgstr "U_končit"
 
-#: src/gtk/help-overlay.ui:11
+#: src/shortcuts-dialog.ui:6
 msgctxt "shortcut window"
 msgid "General"
 msgstr "Obecné"
 
-#: src/gtk/help-overlay.ui:14
+#: src/shortcuts-dialog.ui:9
 msgctxt "shortcut window"
 msgid "Show Shortcuts"
 msgstr "Zobrazit zkratky"
 
-#: src/gtk/help-overlay.ui:20
+#: src/shortcuts-dialog.ui:15
 msgctxt "shortcut window"
 msgid "Quit"
 msgstr "Ukončit"
@@ -376,7 +386,7 @@ msgid "Settings"
 msgstr "Nastavení"
 
 #: src/plugins/default/default-switch-profile-action.c:264
-#: src/plugins/default/default.plugin.desktop.in:3
+#: src/plugins/default/default.plugin.desktop.in:2
 msgid "Stream Deck"
 msgstr "Stream Deck"
 
@@ -409,7 +419,7 @@ msgstr "_Zrušit"
 msgid "_Set"
 msgstr "Nas_tavit"
 
-#: src/plugins/desktop/desktop.plugin.desktop.in:3
+#: src/plugins/desktop/desktop.plugin.desktop.in:2
 msgid "Desktop"
 msgstr "Plocha"
 
@@ -421,7 +431,7 @@ msgstr "Skóre"
 msgid "Keep track of your score. Reset with a long press."
 msgstr "Sledujte své skóre. Resetujte dlouhým stisknutím."
 
-#: src/plugins/gaming/gaming.plugin.desktop.in:3
+#: src/plugins/gaming/gaming.plugin.desktop.in:2
 msgid "Gaming"
 msgstr "Hraní"
 
@@ -488,7 +498,7 @@ msgstr "Vybrat soubor"
 msgid "URL"
 msgstr "Adresa URL"
 
-#: src/plugins/launcher/launcher.plugin.desktop.in:3
+#: src/plugins/launcher/launcher.plugin.desktop.in:2
 msgid "Launcher"
 msgstr "Spouštěč"
 
@@ -524,7 +534,7 @@ msgstr "Upravit datový obsah"
 msgid "HTTP Request Payload"
 msgstr "Datový obsah HTTP požadavku"
 
-#: src/plugins/network/network.plugin.desktop.in:3
+#: src/plugins/network/network.plugin.desktop.in:2
 msgid "Network"
 msgstr "Síť"
 
@@ -554,10 +564,6 @@ msgstr "Přepnout ztlumení"
 msgid "Show / Hide Source"
 msgstr "Zobrazit / skrýt zdroj"
 
-#: src/plugins/obs-studio/obs-connection.c:800
-msgid "Invalid password"
-msgstr "Neplatné heslo"
-
 #: src/plugins/obs-studio/obs-connection-settings.ui:8
 msgid "Connection Settings"
 msgstr "Nastavení připojení"
@@ -574,7 +580,7 @@ msgstr "Port"
 msgid "Password"
 msgstr "Heslo"
 
-#: src/plugins/obs-studio/obs-switch-scene-action.c:286
+#: src/plugins/obs-studio/obs-switch-scene-action.c:284
 msgid "Scene"
 msgstr "Scéna"
 
@@ -602,20 +608,20 @@ msgstr "Skrýt"
 msgid "Show"
 msgstr "Zobrazit"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:482
+#: src/plugins/obs-studio/obs-toggle-source-action.c:480
 #: src/plugins/soundboard/soundboard-play-action-prefs.ui:22
 msgid "Behavior"
 msgstr "Chování"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:493
+#: src/plugins/obs-studio/obs-toggle-source-action.c:491
 msgid "Audio Source"
 msgstr "Zdroj zvuku"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:495
+#: src/plugins/obs-studio/obs-toggle-source-action.c:493
 msgid "Source"
 msgstr "Zdroj"
 
-#: src/plugins/obs-studio/obs-studio.plugin.desktop.in:3
+#: src/plugins/obs-studio/obs-studio.plugin.desktop.in:2
 msgid "OBS Studio"
 msgstr "OBS Studio"
 
@@ -691,9 +697,12 @@ msgstr "Stisknout a podržet"
 msgid "Volume"
 msgstr "Hlasitost"
 
-#: src/plugins/soundboard/soundboard.plugin.desktop.in:3
+#: src/plugins/soundboard/soundboard.plugin.desktop.in:2
 msgid "Soundboard"
 msgstr "Soundboard"
+
+#~ msgid "Invalid password"
+#~ msgstr "Neplatné heslo"
 
 #~ msgid "Stream Deck +"
 #~ msgstr "Stream Deck +"
@@ -706,6 +715,3 @@ msgstr "Soundboard"
 
 #~ msgid "_Open"
 #~ msgstr "_Otevřít"
-
-#~ msgid "Georges Basile Stavracas Neto"
-#~ msgstr "Georges Basile Stavracas Neto"
