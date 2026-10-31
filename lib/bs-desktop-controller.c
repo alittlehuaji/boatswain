@@ -70,6 +70,38 @@ propagate_error_to_tasks (BsDesktopController *self,
  */
 
 static void
+on_color_picked_cb (GObject      *source_object,
+                    GAsyncResult *result,
+                    gpointer      user_data)
+{
+  g_autoptr (GVariant) variant = NULL;
+  g_autoptr (GError) error = NULL;
+  g_autoptr (GTask) task = user_data;
+  double r, g, b;
+  GdkRGBA color = {};
+
+  g_assert (G_IS_TASK (task));
+
+  variant = xdp_portal_pick_color_finish (XDP_PORTAL (source_object), result, &error);
+  if (error)
+    {
+      g_task_return_error (task, g_steal_pointer (&error));
+      return;
+    }
+
+  g_variant_get (variant, "(ddd)", &r, &g, &b);
+
+  color = (GdkRGBA) {
+    .red = r,
+    .green = g,
+    .blue = b,
+    .alpha = 1.0,
+  };
+
+  g_task_return_pointer (task, gdk_rgba_copy (&color), (GDestroyNotify) gdk_rgba_free);
+}
+
+static void
 on_session_started_cb (GObject      *source_object,
                        GAsyncResult *result,
                        gpointer      user_data)
@@ -339,4 +371,57 @@ bs_desktop_controller_release_key (BsDesktopController *self,
   g_return_if_fail (XDP_IS_SESSION (self->session));
 
   xdp_session_keyboard_key (self->session, TRUE, keysym, XDP_KEY_RELEASED);
+}
+
+/**
+ * bs_desktop_controller_pick_color:
+ * @self: an #BsDesktopController
+ * @cancellable: (nullable): a #GCancellable
+ * @callback: a #GAsyncReadyCallback to execute upon completion
+ * @user_data: closure data for @callback
+ *
+ * Picks a color.
+ */
+void
+bs_desktop_controller_pick_color (BsDesktopController *self,
+                                  GCancellable        *cancellable,
+                                  GAsyncReadyCallback  callback,
+                                  gpointer             user_data)
+{
+  g_autoptr (GTask) task = NULL;
+
+  task = g_task_new (self, cancellable, callback, user_data);
+  g_task_set_static_name (task, "bs_desktop_controller_pick_color");
+  g_task_set_source_tag (task, bs_desktop_controller_pick_color);
+
+  if (!self->portal)
+    {
+      g_task_return_error (task, g_error_new (G_IO_ERROR, G_IO_ERROR_NOT_INITIALIZED, "No portal connection"));
+      return;
+    }
+
+  xdp_portal_pick_color (self->portal, NULL, self->cancellable, on_color_picked_cb, g_steal_pointer (&task));
+}
+
+/**
+ * bs_desktop_controller_pick_color_finish:
+ * @self: an #BsDesktopController
+ * @result: a #GAsyncResult provided to callback
+ * @error: a location for a #GError, or %NULL
+ *
+ * Finishes picking a color.
+ *
+ * Returns: (transfer full): a #GdkRGBA
+ */
+GdkRGBA *
+bs_desktop_controller_pick_color_finish (BsDesktopController  *self,
+                                         GAsyncResult         *result,
+                                         GError              **error)
+{
+  g_return_val_if_fail (BS_IS_DESKTOP_CONTROLLER (self), FALSE);
+  g_return_val_if_fail (error == NULL || *error == NULL, FALSE);
+  g_return_val_if_fail (g_task_is_valid (result, self), FALSE);
+  g_return_val_if_fail (g_task_get_source_tag (G_TASK (result)) == bs_desktop_controller_pick_color, FALSE);
+
+  return g_task_propagate_pointer (G_TASK (result), error);
 }
