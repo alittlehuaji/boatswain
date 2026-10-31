@@ -1887,8 +1887,6 @@ retry:
 static DexFuture *
 main_connection_fiber (gpointer user_data)
 {
-  g_autoptr (DexFuture) next_request = NULL;
-  g_autoptr (DexFuture) next_message = NULL;
   WorkerFiberState *state = user_data;
 
   g_assert (state != NULL);
