@@ -118,7 +118,7 @@ network_connected_cb (GObject      *source,
 
 static void
 network_http_action_handle_event (BsAction *action,
-                                      BsEvent  *event)
+                                  BsEvent  *event)
 {
   NetworkHttpAction *self = (NetworkHttpAction *) action;
   g_autoptr (SoupMessage) message = NULL;
