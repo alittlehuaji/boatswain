@@ -20,6 +20,7 @@
  */
 
 #include "desktop-action-factory.h"
+#include "desktop-color-picker-action.h"
 #include "desktop-keyboard-shortcut-action.h"
 
 #include <glib/gi18n.h>
@@ -32,6 +33,12 @@ struct _DesktopActionFactory
 G_DEFINE_FINAL_TYPE (DesktopActionFactory, desktop_action_factory, BS_TYPE_ACTION_FACTORY);
 
 static const BsActionEntry entries[] = {
+  {
+    .id = "desktop-color-picker",
+    .icon_name = "pipette-symbolic",
+    .name = N_("Color Picker"),
+    .description = N_("Pick colors from screen"),
+  },
   {
     .id = "desktop-keyboard-shortcut",
     .icon_name = "preferences-desktop-keyboard-shortcuts-symbolic",
@@ -48,7 +55,9 @@ desktop_action_factory_create_action (BsActionFactory *action_factory,
 
   g_assert (DESKTOP_IS_ACTION_FACTORY (self));
 
-  if (g_strcmp0 (bs_action_info_get_id (action_info), "desktop-keyboard-shortcut") == 0)
+  if (g_strcmp0 (bs_action_info_get_id (action_info), "desktop-color-picker") == 0)
+    return desktop_color_picker_action_new ();
+  else if (g_strcmp0 (bs_action_info_get_id (action_info), "desktop-keyboard-shortcut") == 0)
     return desktop_keyboard_shortcut_action_new ();
 
   return NULL;

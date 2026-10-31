@@ -9,6 +9,7 @@ plugin_file = i18n.merge_file(
 
 plugins_sources += files(
   'desktop-action-factory.c',
+  'desktop-color-picker-action.c',
   'desktop-keyboard-shortcut-action.c',
   'desktop-shortcut-dialog.c',
   'desktop-plugin.c',

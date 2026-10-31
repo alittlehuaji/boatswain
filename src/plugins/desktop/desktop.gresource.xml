@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gresources>
   <gresource prefix="/com/feaneron/Boatswain/plugins/desktop">
+    <file alias="icons/scalable/emblems/color-symbolic.svg">icons/color-symbolic.svg</file>
+    <file alias="icons/scalable/emblems/pipette-symbolic.svg">icons/pipette-symbolic.svg</file>
     <file alias="icons/scalable/emblems/preferences-desktop-keyboard-shortcuts-symbolic.svg">icons/preferences-desktop-keyboard-shortcuts-symbolic.svg</file>
     <file alias="icons/scalable/emblems/preferences-desktop-remote-desktop-symbolic.svg">icons/preferences-desktop-remote-desktop-symbolic.svg</file>
 

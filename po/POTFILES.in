@@ -35,6 +35,7 @@ src/plugins/default/default-multi-action-row.c
 src/plugins/default/default-switch-profile-action.c
 src/plugins/default/default.plugin.desktop.in
 src/plugins/desktop/desktop-action-factory.c
+src/plugins/desktop/desktop-color-picker-action.c
 src/plugins/desktop/desktop-keyboard-shortcut-action.c
 src/plugins/desktop/desktop-shortcut-dialog.ui
 src/plugins/desktop/desktop.plugin.desktop.in
