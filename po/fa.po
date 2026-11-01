@@ -7,15 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: boatswain main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/boatswain/issues\n"
-"POT-Creation-Date: 2026-04-11 20:20+0000\n"
-"PO-Revision-Date: 2026-04-11 20:20+0000\n"
-"Last-Translator: Johnny Warner <kiperking1@gmail.com>\n"
+"POT-Creation-Date: 2026-10-31 15:56+0000\n"
+"PO-Revision-Date: 2026-11-01 16:57+0330\n"
+"Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Persian <fa@li.org>\n"
 "Language: fa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.6\n"
 
 #: data/com.feaneron.Boatswain.desktop.in.in:2
 #: data/com.feaneron.Boatswain.metainfo.xml.in.in:6
@@ -25,7 +26,8 @@ msgstr "کشتی بادبانی"
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/com.feaneron.Boatswain.desktop.in.in:10
 msgid "stream deck;streaming;deck;elgato;"
-msgstr "استریم دک؛ جریان؛ دک؛ الگاتو"
+msgstr ""
+"boatswain;stream deck;streaming;deck;elgato;استریم دک؛ جریان؛ دک؛ الگاتو;"
 
 #: data/com.feaneron.Boatswain.gschema.xml:7
 #: data/com.feaneron.Boatswain.gschema.xml:8
@@ -38,7 +40,8 @@ msgstr "استریم دک‌های الگاتو خود را کنترل کنید"
 
 #: data/com.feaneron.Boatswain.metainfo.xml.in.in:14
 msgid "Boatswain allows you to control Elgato Stream Deck devices."
-msgstr "کشتی‌بادبانی به شما امکان می‌دهد دستگاه‌های استریم دک الگاتو را کنترل کنید."
+msgstr ""
+"کشتی‌بادبانی به شما امکان می‌دهد دستگاه‌های استریم دک الگاتو را کنترل کنید."
 
 #: data/com.feaneron.Boatswain.metainfo.xml.in.in:15
 msgid "With Boatswain you will be able to:"
@@ -63,7 +66,8 @@ msgstr "جلوه‌های صوتی را هنگام اجرا خود پخش کنی
 #: data/com.feaneron.Boatswain.metainfo.xml.in.in:21
 msgid ""
 "Control OBS Studio using Stream Deck (requires the obs-websocket extension)"
-msgstr "کنترل OBS Studio با استفاده از استریم دک (نیاز به افزونه obs-websocket دارد)"
+msgstr ""
+"کنترل OBS Studio با استفاده از استریم دک (نیاز به افزونه obs-websocket دارد)"
 
 #: data/com.feaneron.Boatswain.metainfo.xml.in.in:22
 msgid "Send network requests"
@@ -71,11 +75,15 @@ msgstr "ارسال درخواست‌های شبکه"
 
 #: data/com.feaneron.Boatswain.metainfo.xml.in.in:23
 msgid "Keep track of your gaming score"
-msgstr "امتیاز بازی خود را پیگیری کنید"
+msgstr "نگه داشتن آمار امتیاز بازیتان"
 
 #: data/com.feaneron.Boatswain.metainfo.xml.in.in:24
 msgid "Open files and launch applications"
-msgstr "باز کردن فایل‌ها و اجرای برنامه‌ها"
+msgstr "گشودن پرونده‌ها و اجرای برنامه‌ها"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:28
+msgid "Georges Basile Stavracas Neto"
+msgstr "جورجس باسیل استاوراکاس نه‌تو"
 
 #. Translators: this is a product name. In most cases, it is not translated.
 #. * Please verify if Elgato translates their product names on your locale.
@@ -127,21 +135,28 @@ msgstr "استریم دک پلاس الگاتو"
 msgid "Elgato Stream Deck XL"
 msgstr "استریم دک الگاتو بزرگ"
 
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Razer translates their product names on your locale.
+#.
+#: lib/devices/loupedeck/razer-stream-controller-x.c:168
+msgid "Razer Stream Controller X"
+msgstr "واپایشگر جریان X ریزر"
+
 #: lib/devices/mock/mock-device.c:108
 msgid "Feaneron Hangar Mild"
-msgstr ""
+msgstr "فه‌نه‌رون هنگر Mild"
 
 #: lib/devices/mock/mock-device.c:125
 msgid "Feaneron Hangar XL"
-msgstr "آشیانه هواپیما بزرگ"
+msgstr "فه‌نه‌رون هنگر XL"
 
-#: lib/bs-device.c:361
+#: lib/bs-device.c:314
 msgid "Default"
-msgstr "پیش‌فرض"
+msgstr "پیش‌گزیده"
 
 #: lib/bs-profile.c:185
 msgid "Unnamed profile"
-msgstr "نمایه بی‌نام"
+msgstr "نماگر بی‌نام"
 
 #: src/bs-application.c:48
 msgid "Enable debug messages"
@@ -160,18 +175,18 @@ msgid ""
 "actions."
 msgstr "کشتی بادبانی برای شناسایی و اجرای استریم دک باید در پس‌زمینه اجرا شود."
 
-#: src/bs-button-editor.c:327
+#: src/bs-button-editor.c:297
 msgid "All supported formats"
 msgstr "همه فرمت‌های پشتیبانی شده"
 
-#: src/bs-button-editor.c:336
+#: src/bs-button-editor.c:306
 msgid "Select icon"
 msgstr "انتخاب نماد"
 
-#: src/bs-button-editor.c:337
+#: src/bs-button-editor.c:307
 #: src/plugins/network/network-http-action-prefs.c:147
 msgid "Open"
-msgstr "بازکردن"
+msgstr "گشودن"
 
 #: src/bs-button-editor.ui:13
 msgid "Button Properties"
@@ -187,20 +202,20 @@ msgstr "رنگ پس‌زمینه"
 
 #: src/bs-button-editor.ui:232 src/bs-touchscreen-slot-editor.ui:63
 msgid "Select Action"
-msgstr "انتخاب حرکت"
+msgstr "انتخاب کنش"
 
 #: src/bs-button-editor.ui:250 src/bs-touchscreen-slot-editor.ui:81
 msgid "Remove Action"
-msgstr "حذف حرکت"
+msgstr "حذف کنش"
 
 #: src/bs-button-editor.ui:272 src/bs-touchscreen-slot-editor.ui:103
 #: src/plugins/default/default-multi-action-editor.ui:67
 msgid "Actions"
-msgstr "حرکات"
+msgstr "کنش‌ها"
 
 #: src/bs-device-editor.ui:65
 msgid "Select a button"
-msgstr "انتخاب دکمه"
+msgstr "گزینش دکمه"
 
 #: src/bs-profile-row.ui:8 src/bs-profile-row.ui:87
 msgid "Rename"
@@ -222,7 +237,7 @@ msgstr "حذف"
 #: src/bs-touchscreen-background-dialog.c:63
 #: src/bs-touchscreen-background-dialog.ui:44
 msgid "Adwaita"
-msgstr "نادوگانگی"
+msgstr "تک"
 
 #: src/bs-touchscreen-background-dialog.c:64
 msgid "Glass"
@@ -255,7 +270,7 @@ msgstr "صفحه لمسی"
 
 #: src/bs-touchscreen-slot-editor.ui:51 src/bs-touchscreen-slot-editor.ui:58
 msgid "Action"
-msgstr "حرکت"
+msgstr "کنش"
 
 #: src/bs-window.ui:38
 msgid "No Stream Deck Found"
@@ -263,11 +278,11 @@ msgstr "هیچ استریم دکی یافت نشد"
 
 #: src/bs-window.ui:39
 msgid "Plug in a Stream Deck device to use it"
-msgstr "برای استفاده از آن، یک دستگاه استریم دک را وصل کنید"
+msgstr "وصل کردن افزارهٔ استریم‌دکی برای استفاده"
 
 #: src/bs-window.ui:155
 msgid "New profile…"
-msgstr "نمایه جدید..."
+msgstr "نماگر جدید…"
 
 #: src/bs-window.ui:180 src/plugins/default/default-action-factory.c:53
 msgid "Brightness"
@@ -275,15 +290,15 @@ msgstr "روشنایی"
 
 #: src/bs-window.ui:216
 msgid "Firmware"
-msgstr "میان‌افزار"
+msgstr "ثابت‌افزار"
 
 #: src/bs-window.ui:275
 msgid "_Keyboard Shortcuts"
-msgstr "میانبر صفحه‌کلید"
+msgstr "_میان‌برهای صفحه‌کلید"
 
 #: src/bs-window.ui:279
 msgid "_About Boatswain"
-msgstr "درباره کشتی بادبانی"
+msgstr "دربارهٔ کشتی بادبانی"
 
 #: src/bs-window.ui:283
 msgid "_Quit"
@@ -292,12 +307,12 @@ msgstr "خروچ"
 #: src/shortcuts-dialog.ui:6
 msgctxt "shortcut window"
 msgid "General"
-msgstr "کلی"
+msgstr "عمومی"
 
 #: src/shortcuts-dialog.ui:9
 msgctxt "shortcut window"
 msgid "Show Shortcuts"
-msgstr "نمایش میانبرها"
+msgstr "نمایش میان‌برها"
 
 #: src/shortcuts-dialog.ui:15
 msgctxt "shortcut window"
@@ -306,19 +321,19 @@ msgstr "خروچ"
 
 #: src/plugins/default/default-action-factory.c:41
 msgid "Folder"
-msgstr "پوشه"
+msgstr "شاخه‌"
 
 #: src/plugins/default/default-action-factory.c:47
 msgid "Switch Profile"
-msgstr "تعویض نمایه"
+msgstr "تعویض نماگر"
 
 #: src/plugins/default/default-action-factory.c:59
 msgid "Multiple Actions"
-msgstr "حرکات چندگانه"
+msgstr "کنش‌های چندگانه"
 
 #: src/plugins/default/default-action-factory.c:65
 msgid "Go Up"
-msgstr "برو بالا"
+msgstr "بالا رفتن"
 
 #. Translators: "Constant" as in "Constant value of brightness"
 #: src/plugins/default/default-brightness-action.c:141
@@ -344,19 +359,19 @@ msgstr "مقدار"
 #: src/plugins/default/default-multi-action-editor.c:303
 #: src/plugins/default/default-multi-action-row.c:141
 msgid "Delay"
-msgstr "تاخیر"
+msgstr "تأخیر"
 
 #: src/plugins/default/default-multi-action-editor.ui:31
 msgid "Add action"
-msgstr "افزودن حرکت"
+msgstr "افزودن کنش"
 
 #: src/plugins/default/default-multi-action-editor.ui:49
 msgid "Add Action"
-msgstr "افزودن حرکت"
+msgstr "افزودن کنش"
 
 #: src/plugins/default/default-multi-action-editor.ui:73
 msgid "Others"
-msgstr "بقیه"
+msgstr "دیگر"
 
 #: src/plugins/default/default-multi-action-editor.ui:83
 msgid "Settings"
@@ -369,36 +384,48 @@ msgstr "استریم دک"
 
 #: src/plugins/default/default-switch-profile-action.c:287
 msgid "Profile"
-msgstr "نمایه"
-
-#: src/plugins/desktop/desktop-action-factory.c:38
-#: src/plugins/desktop/desktop-keyboard-shortcut-action.c:277
-msgid "Keyboard Shortcut"
-msgstr "میانبر صفحه کلید"
+msgstr "نماگر"
 
 #: src/plugins/desktop/desktop-action-factory.c:39
+msgid "Color Picker"
+msgstr "رنگ‌بردار"
+
+#: src/plugins/desktop/desktop-action-factory.c:40
+msgid "Pick colors from screen"
+msgstr "گزینش رنگ‌ها از صفحه"
+
+#: src/plugins/desktop/desktop-action-factory.c:45
+#: src/plugins/desktop/desktop-keyboard-shortcut-action.c:277
+msgid "Keyboard Shortcut"
+msgstr "میان‌بر صفحه کلید"
+
+#: src/plugins/desktop/desktop-action-factory.c:46
 msgid "Trigger a keyboard shortcut"
 msgstr "فعال کردن یک میانبر صفحه کلید"
 
+#: src/plugins/desktop/desktop-color-picker-action.c:204
+msgid "Copy to Clipboard"
+msgstr "رونوشت در تخته‌گیره"
+
 #: src/plugins/desktop/desktop-shortcut-dialog.ui:7
 msgid "Set Shortcut"
-msgstr "تنظیم میانبر"
+msgstr "تنظیم میان‌بر"
 
 #: src/plugins/desktop/desktop-shortcut-dialog.ui:66
 msgid "Press Esc to cancel"
-msgstr "برای لغو Esc را فشار دهید"
+msgstr "گریز برای لغو"
 
 #: src/plugins/desktop/desktop-shortcut-dialog.ui:100
 msgid "_Cancel"
-msgstr "لغو"
+msgstr "_لغو"
 
 #: src/plugins/desktop/desktop-shortcut-dialog.ui:109
 msgid "_Set"
-msgstr "تنظیم"
+msgstr "_تنظیم"
 
 #: src/plugins/desktop/desktop.plugin.desktop.in:2
 msgid "Desktop"
-msgstr "دسکتاپ"
+msgstr "میزکار"
 
 #: src/plugins/gaming/gaming.js:37
 msgid "Score"
@@ -406,7 +433,8 @@ msgstr "امتیاز"
 
 #: src/plugins/gaming/gaming.js:38
 msgid "Keep track of your score. Reset with a long press."
-msgstr "امتیاز خود را پیگیری کنید. با فشار طولانی، آن را به حالت اولیه برگردانید."
+msgstr ""
+"امتیاز خود را پیگیری کنید. با فشار طولانی، آن را به حالت اولیه برگردانید."
 
 #: src/plugins/gaming/gaming.plugin.desktop.in:2
 msgid "Gaming"
@@ -414,7 +442,7 @@ msgstr "بازی"
 
 #: src/plugins/gaming/score.js:39
 msgid "score.txt"
-msgstr "پرونده امتیاز"
+msgstr "امتیاز.txt"
 
 #. Restore score
 #: src/plugins/gaming/score.js:352
@@ -427,12 +455,14 @@ msgstr "رنگ متن"
 
 #: src/plugins/gaming/score.js:384
 msgid "Save to File"
-msgstr "ذخیره پرونده"
+msgstr "ذخیره در پرونده"
 
 #: src/plugins/gaming/score.js:385
 msgid ""
 "Save score to a text file. Other apps such as OBS Studio may read from it."
-msgstr "ذخیره امتیاز در یک فایل متنی. برنامه‌های دیگر مانند OBS Studio ممکن است از آن بخوانند."
+msgstr ""
+"ذخیره امتیاز در یک فایل متنی. برنامه‌های دیگر مانند OBS Studio ممکن است از آن "
+"بخوانند."
 
 #: src/plugins/gaming/score.js:394
 #: src/plugins/launcher/launcher-open-file-action.c:213
@@ -443,39 +473,39 @@ msgstr "پرونده"
 
 #: src/plugins/gaming/score.js:413
 msgid "Text File (.txt)"
-msgstr "فایل متنی (.txt)"
+msgstr "پروندهٔ متنی (.txt)"
 
 #: src/plugins/launcher/launcher-action-factory.c:39
 msgid "Launch Application"
-msgstr "اجرا برنامه"
+msgstr "اجرای برنامه"
 
 #: src/plugins/launcher/launcher-action-factory.c:45
 msgid "Open File"
-msgstr "بازکردن پرونده"
+msgstr "گشودن پرونده"
 
 #: src/plugins/launcher/launcher-action-factory.c:51
 msgid "Open URL"
-msgstr "بازکردن آدرس اینترنتی"
+msgstr "گشودن نشانی"
 
 #: src/plugins/launcher/launcher-launch-preferences.ui:8
 msgid "Choose Application"
-msgstr "انتخاب برنامه"
+msgstr "گزینش برنامه"
 
 #: src/plugins/launcher/launcher-open-file-action.c:68
 msgid "No file selected"
-msgstr "پرونده‌ای انتخاب نشده است"
+msgstr "هیچ پرونده‌ای گزیده نشده"
 
 #: src/plugins/launcher/launcher-open-file-action.c:156
 msgid "Select File"
-msgstr "انتخاب پرونده"
+msgstr "گزینش پرونده"
 
 #: src/plugins/launcher/launcher-open-url-action.c:108
 msgid "URL"
-msgstr "آدرس اینترنتی"
+msgstr "نشانی"
 
 #: src/plugins/launcher/launcher.plugin.desktop.in:2
 msgid "Launcher"
-msgstr "راه‌اندازه"
+msgstr "اجراگر"
 
 #: src/plugins/network/network-action-factory.c:39
 msgid "HTTP Request"
@@ -483,199 +513,195 @@ msgstr "درخواست HTTP"
 
 #: src/plugins/network/network-action-factory.c:40
 msgid "Send GET and POST requests to a webserver"
-msgstr ""
+msgstr "فرستادن درخواست‌های GET و POST به کارساز وب"
 
 #: src/plugins/network/network-http-action-prefs.c:146
 msgid "Select payload file"
-msgstr ""
+msgstr "گزینش پروندهٔ محموله"
 
 #: src/plugins/network/network-http-action-prefs.ui:14
 msgid "URI"
-msgstr ""
+msgstr "نشانی"
 
 #: src/plugins/network/network-http-action-prefs.ui:22
 msgid "Method"
-msgstr ""
+msgstr "روش"
 
 #: src/plugins/network/network-http-action-prefs.ui:45
 msgid "Payload source"
-msgstr ""
+msgstr "مبدأ محموله"
 
 #: src/plugins/network/network-http-action-prefs.ui:82
 msgid "Edit payload"
-msgstr ""
+msgstr "ویرایش محموله"
 
 #: src/plugins/network/network-http-action-prefs.ui:99
 msgid "HTTP Request Payload"
-msgstr ""
+msgstr "محمولهٔ درخواست HTTP"
 
 #: src/plugins/network/network.plugin.desktop.in:2
 msgid "Network"
-msgstr ""
+msgstr "شبکه"
 
 #: src/plugins/obs-studio/obs-action-factory.c:44
 msgid "Switch Scene"
-msgstr ""
+msgstr "تعویض صحنه"
 
 #. Translators: "Record" is a verb here
 #: src/plugins/obs-studio/obs-action-factory.c:51
 msgid "Record"
-msgstr ""
+msgstr "ضبط"
 
 #. Translators: "Stream" is a verb here
 #: src/plugins/obs-studio/obs-action-factory.c:58
 msgid "Stream"
-msgstr ""
+msgstr "جریان"
 
 #: src/plugins/obs-studio/obs-action-factory.c:64
 msgid "Virtual Camera"
-msgstr ""
+msgstr "دوربین مجازی"
 
 #: src/plugins/obs-studio/obs-action-factory.c:70
 msgid "Toggle Mute"
-msgstr ""
+msgstr "تغییر حالت خموشی"
 
 #: src/plugins/obs-studio/obs-action-factory.c:76
 msgid "Show / Hide Source"
-msgstr ""
-
-#: src/plugins/obs-studio/obs-connection.c:800
-msgid "Invalid password"
-msgstr ""
+msgstr "نمایش یا نهفتن مبدأ"
 
 #: src/plugins/obs-studio/obs-connection-settings.ui:8
 msgid "Connection Settings"
-msgstr ""
+msgstr "تنظمیات اتّصال"
 
 #: src/plugins/obs-studio/obs-connection-settings.ui:12
 msgid "Host"
-msgstr ""
+msgstr "میزبان"
 
 #: src/plugins/obs-studio/obs-connection-settings.ui:20
 msgid "Port"
-msgstr ""
+msgstr "درگاه"
 
 #: src/plugins/obs-studio/obs-connection-settings.ui:45
 msgid "Password"
-msgstr ""
+msgstr "گذرواژه"
 
-#: src/plugins/obs-studio/obs-switch-scene-action.c:286
+#: src/plugins/obs-studio/obs-switch-scene-action.c:284
 msgid "Scene"
-msgstr ""
+msgstr "صحنه"
 
 #: src/plugins/obs-studio/obs-toggle-source-action.c:123
 msgid "Toggle mute"
-msgstr ""
+msgstr "تغییر وضعیت خموشی"
 
 #: src/plugins/obs-studio/obs-toggle-source-action.c:124
 msgid "Mute"
-msgstr ""
+msgstr "خموش"
 
 #: src/plugins/obs-studio/obs-toggle-source-action.c:125
 msgid "Unmute"
-msgstr ""
+msgstr "باصدا"
 
 #: src/plugins/obs-studio/obs-toggle-source-action.c:129
 msgid "Toggle visibility"
-msgstr ""
+msgstr "تغییر وضعیت نمایانی"
 
 #: src/plugins/obs-studio/obs-toggle-source-action.c:130
 msgid "Hide"
-msgstr ""
+msgstr "نهفتن"
 
 #: src/plugins/obs-studio/obs-toggle-source-action.c:131
 msgid "Show"
-msgstr ""
+msgstr "نمایش"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:482
+#: src/plugins/obs-studio/obs-toggle-source-action.c:480
 #: src/plugins/soundboard/soundboard-play-action-prefs.ui:22
 msgid "Behavior"
-msgstr ""
+msgstr "رفتار"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:491
+msgid "Audio Source"
+msgstr "منبع صدا"
 
 #: src/plugins/obs-studio/obs-toggle-source-action.c:493
-msgid "Audio Source"
-msgstr ""
-
-#: src/plugins/obs-studio/obs-toggle-source-action.c:495
 msgid "Source"
-msgstr ""
+msgstr "منبع"
 
 #: src/plugins/obs-studio/obs-studio.plugin.desktop.in:2
 msgid "OBS Studio"
-msgstr ""
+msgstr "استودیو OBS"
 
 #: src/plugins/soundboard/soundboard-action-factory.c:40
 msgid "Music Player"
-msgstr ""
+msgstr "پخش‌کنندهٔ آهنگ"
 
 #: src/plugins/soundboard/soundboard-action-factory.c:41
 msgid "Control the active music player"
-msgstr ""
+msgstr "واپایش پخش‌کنندهٔ آهنگ فعّال"
 
 #: src/plugins/soundboard/soundboard-action-factory.c:46
 msgid "Play Audio"
-msgstr ""
+msgstr "پخش صدا"
 
 #: src/plugins/soundboard/soundboard-mpris-action.c:201
 msgid "Next"
-msgstr ""
+msgstr "بعدی"
 
 #: src/plugins/soundboard/soundboard-mpris-action.c:202
 msgid "Pause"
-msgstr ""
+msgstr "مکث"
 
 #: src/plugins/soundboard/soundboard-mpris-action.c:203
 msgid "Play"
-msgstr ""
+msgstr "پخش"
 
 #: src/plugins/soundboard/soundboard-mpris-action.c:204
 msgid "Previous"
-msgstr ""
+msgstr "پیشین"
 
 #: src/plugins/soundboard/soundboard-mpris-action.c:205
 msgid "Stop"
-msgstr ""
+msgstr "توقّف"
 
 #: src/plugins/soundboard/soundboard-mpris-action.c:206
 msgid "Play / Pause"
-msgstr ""
+msgstr "پخش یا مکث"
 
 #: src/plugins/soundboard/soundboard-mpris-action.c:209
 msgid "Playback Action"
-msgstr ""
+msgstr "کنش پخش"
 
 #: src/plugins/soundboard/soundboard-play-action-prefs.c:96
 msgid "Audio Files"
-msgstr ""
+msgstr "پرونده‌های صدا"
 
 #: src/plugins/soundboard/soundboard-play-action-prefs.c:103
 msgid "Select audio file"
-msgstr ""
+msgstr "گزینش پروندهٔ صدا"
 
 #: src/plugins/soundboard/soundboard-play-action-prefs.ui:27
 msgid "Play / Stop"
-msgstr ""
+msgstr "پخش یا توقّف"
 
 #: src/plugins/soundboard/soundboard-play-action-prefs.ui:28
 msgid "Play / Overlap"
-msgstr ""
+msgstr "پخش یا همپوشانی"
 
 #: src/plugins/soundboard/soundboard-play-action-prefs.ui:29
 msgid "Play / Restart"
-msgstr ""
+msgstr "پخش یا آغاز دوباره"
 
 #: src/plugins/soundboard/soundboard-play-action-prefs.ui:30
 msgid "Loop / Stop"
-msgstr ""
+msgstr "حلقه یا توقّف"
 
 #: src/plugins/soundboard/soundboard-play-action-prefs.ui:31
 msgid "Press & Hold"
-msgstr ""
+msgstr "زدن و نگه داشتن"
 
 #: src/plugins/soundboard/soundboard-play-action-prefs.ui:40
 msgid "Volume"
-msgstr ""
+msgstr "حجم صدا"
 
 #: src/plugins/soundboard/soundboard.plugin.desktop.in:2
 msgid "Soundboard"
-msgstr ""
+msgstr "صفحه‌صدا"
