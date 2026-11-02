@@ -8,15 +8,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: boatswain main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/boatswain/issues\n"
-"POT-Creation-Date: 2026-09-05 15:31+0000\n"
-"PO-Revision-Date: 2026-09-06 07:59+0800\n"
+"POT-Creation-Date: 2026-10-31 15:56+0000\n"
+"PO-Revision-Date: 2026-11-02 09:11+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Gtranslator 50.0\n"
+"X-Generator: Gtranslator 51.0\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: data/com.feaneron.Boatswain.desktop.in.in:2
@@ -148,7 +148,7 @@ msgstr "Feaneron Hangar Mild"
 msgid "Feaneron Hangar XL"
 msgstr "Feaneron Hangar XL"
 
-#: lib/bs-device.c:366
+#: lib/bs-device.c:314
 msgid "Default"
 msgstr "默认"
 
@@ -172,15 +172,15 @@ msgid ""
 "actions."
 msgstr "Boatswain 需要在后台运行以检测和执行 Stream Deck 动作。"
 
-#: src/bs-button-editor.c:327
+#: src/bs-button-editor.c:297
 msgid "All supported formats"
 msgstr "所有支持的格式"
 
-#: src/bs-button-editor.c:336
+#: src/bs-button-editor.c:306
 msgid "Select icon"
 msgstr "选择图标"
 
-#: src/bs-button-editor.c:337
+#: src/bs-button-editor.c:307
 #: src/plugins/network/network-http-action-prefs.c:147
 msgid "Open"
 msgstr "打开"
@@ -383,14 +383,26 @@ msgstr "Stream Deck"
 msgid "Profile"
 msgstr "配置文件"
 
-#: src/plugins/desktop/desktop-action-factory.c:38
+#: src/plugins/desktop/desktop-action-factory.c:39
+msgid "Color Picker"
+msgstr "颜色拾取器"
+
+#: src/plugins/desktop/desktop-action-factory.c:40
+msgid "Pick colors from screen"
+msgstr "从屏幕拾取颜色"
+
+#: src/plugins/desktop/desktop-action-factory.c:45
 #: src/plugins/desktop/desktop-keyboard-shortcut-action.c:277
 msgid "Keyboard Shortcut"
 msgstr "键盘快捷键"
 
-#: src/plugins/desktop/desktop-action-factory.c:39
+#: src/plugins/desktop/desktop-action-factory.c:46
 msgid "Trigger a keyboard shortcut"
 msgstr "触发键盘快捷键"
+
+#: src/plugins/desktop/desktop-color-picker-action.c:204
+msgid "Copy to Clipboard"
+msgstr "复制到剪贴板"
 
 #: src/plugins/desktop/desktop-shortcut-dialog.ui:7
 msgid "Set Shortcut"
@@ -551,10 +563,6 @@ msgstr "切换静音"
 msgid "Show / Hide Source"
 msgstr "显示 / 隐藏源"
 
-#: src/plugins/obs-studio/obs-connection.c:800
-msgid "Invalid password"
-msgstr "无效密码"
-
 #: src/plugins/obs-studio/obs-connection-settings.ui:8
 msgid "Connection Settings"
 msgstr "连接设置"
@@ -571,7 +579,7 @@ msgstr "端口"
 msgid "Password"
 msgstr "密码"
 
-#: src/plugins/obs-studio/obs-switch-scene-action.c:286
+#: src/plugins/obs-studio/obs-switch-scene-action.c:284
 msgid "Scene"
 msgstr "场景"
 
@@ -599,16 +607,16 @@ msgstr "隐藏"
 msgid "Show"
 msgstr "显示"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:482
+#: src/plugins/obs-studio/obs-toggle-source-action.c:480
 #: src/plugins/soundboard/soundboard-play-action-prefs.ui:22
 msgid "Behavior"
 msgstr "行为"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:493
+#: src/plugins/obs-studio/obs-toggle-source-action.c:491
 msgid "Audio Source"
 msgstr "音频源"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:495
+#: src/plugins/obs-studio/obs-toggle-source-action.c:493
 msgid "Source"
 msgstr "源"
 
@@ -691,6 +699,9 @@ msgstr "音量"
 #: src/plugins/soundboard/soundboard.plugin.desktop.in:2
 msgid "Soundboard"
 msgstr "响板"
+
+#~ msgid "Invalid password"
+#~ msgstr "无效密码"
 
 #~ msgid "Stream Deck +"
 #~ msgstr "Stream Deck +"
