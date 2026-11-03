@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: boatswain main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/boatswain/issues\n"
-"POT-Creation-Date: 2026-09-05 13:14+0000\n"
-"PO-Revision-Date: 2026-09-05 16:19+0200\n"
+"POT-Creation-Date: 2026-10-31 15:56+0000\n"
+"PO-Revision-Date: 2026-10-31 22:22+0100\n"
 "Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: data/com.feaneron.Boatswain.desktop.in.in:2
 #: data/com.feaneron.Boatswain.metainfo.xml.in.in:6
@@ -148,7 +148,7 @@ msgstr "Feaneron Hangar Mild"
 msgid "Feaneron Hangar XL"
 msgstr "Feaneron Hangar XL"
 
-#: lib/bs-device.c:368
+#: lib/bs-device.c:314
 msgid "Default"
 msgstr "Standard"
 
@@ -175,15 +175,15 @@ msgstr ""
 "Boatswain behöver köras i bakgrunden för att upptäcka och köra Stream Deck-"
 "åtgärder."
 
-#: src/bs-button-editor.c:327
+#: src/bs-button-editor.c:297
 msgid "All supported formats"
 msgstr "Alla format som stöds"
 
-#: src/bs-button-editor.c:336
+#: src/bs-button-editor.c:306
 msgid "Select icon"
 msgstr "Välj ikon"
 
-#: src/bs-button-editor.c:337
+#: src/bs-button-editor.c:307
 #: src/plugins/network/network-http-action-prefs.c:147
 msgid "Open"
 msgstr "Öppna"
@@ -386,14 +386,26 @@ msgstr "Stream Deck"
 msgid "Profile"
 msgstr "Profil"
 
-#: src/plugins/desktop/desktop-action-factory.c:38
+#: src/plugins/desktop/desktop-action-factory.c:39
+msgid "Color Picker"
+msgstr "Färgväljare"
+
+#: src/plugins/desktop/desktop-action-factory.c:40
+msgid "Pick colors from screen"
+msgstr "Välj färger från skärmen"
+
+#: src/plugins/desktop/desktop-action-factory.c:45
 #: src/plugins/desktop/desktop-keyboard-shortcut-action.c:277
 msgid "Keyboard Shortcut"
 msgstr "Tangentbordsgenväg"
 
-#: src/plugins/desktop/desktop-action-factory.c:39
+#: src/plugins/desktop/desktop-action-factory.c:46
 msgid "Trigger a keyboard shortcut"
 msgstr "Utlös en tangentbordsgenväg"
+
+#: src/plugins/desktop/desktop-color-picker-action.c:204
+msgid "Copy to Clipboard"
+msgstr "Kopiera till urklipp"
 
 #: src/plugins/desktop/desktop-shortcut-dialog.ui:7
 msgid "Set Shortcut"
@@ -556,10 +568,6 @@ msgstr "Tysta / Aktivera ljud"
 msgid "Show / Hide Source"
 msgstr "Visa / Dölj källa"
 
-#: src/plugins/obs-studio/obs-connection.c:800
-msgid "Invalid password"
-msgstr "Ogiltigt lösenord"
-
 #: src/plugins/obs-studio/obs-connection-settings.ui:8
 msgid "Connection Settings"
 msgstr "Anslutningsinställningar"
@@ -576,7 +584,7 @@ msgstr "Port"
 msgid "Password"
 msgstr "Lösenord"
 
-#: src/plugins/obs-studio/obs-switch-scene-action.c:286
+#: src/plugins/obs-studio/obs-switch-scene-action.c:284
 msgid "Scene"
 msgstr "Scen"
 
@@ -604,16 +612,16 @@ msgstr "Dölj"
 msgid "Show"
 msgstr "Visa"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:482
+#: src/plugins/obs-studio/obs-toggle-source-action.c:480
 #: src/plugins/soundboard/soundboard-play-action-prefs.ui:22
 msgid "Behavior"
 msgstr "Beteende"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:493
+#: src/plugins/obs-studio/obs-toggle-source-action.c:491
 msgid "Audio Source"
 msgstr "Ljudkälla"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:495
+#: src/plugins/obs-studio/obs-toggle-source-action.c:493
 msgid "Source"
 msgstr "Källa"
 
@@ -696,6 +704,9 @@ msgstr "Volym"
 #: src/plugins/soundboard/soundboard.plugin.desktop.in:2
 msgid "Soundboard"
 msgstr "Mixerbord"
+
+#~ msgid "Invalid password"
+#~ msgstr "Ogiltigt lösenord"
 
 #~ msgid "Stream Deck +"
 #~ msgstr "Stream Deck +"
