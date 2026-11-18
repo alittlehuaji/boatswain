@@ -3,16 +3,16 @@
 # This file is distributed under the same license as the boatswain package.
 #
 # Sabri Ünal <yakushabb@gmail.com>, 2023, 2024.
-# Emin Tufan Çetin <etcetin@gmail.com>, 2023, 2024, 2025.
 # Muhammet Kara <muhammetk@gmail.com>, 2025-2026.
+# Emin Tufan Çetin <etcetin@gmail.com>, 2023, 2024, 2025, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: boatswain main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/boatswain/issues\n"
-"POT-Creation-Date: 2026-09-13 03:05+0000\n"
-"PO-Revision-Date: 2026-09-14 00:42+0300\n"
-"Last-Translator: Muhammet Kara <muhammetk@gmail.com>\n"
+"POT-Creation-Date: 2026-10-31 15:56+0000\n"
+"PO-Revision-Date: 2026-11-18 08:00+0300\n"
+"Last-Translator: Emin Tufan Çetin <etcetin@gmail.com>\n"
 "Language-Team: Turkish <takim@gnome.org.tr>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
@@ -29,7 +29,7 @@ msgstr "Boatswain"
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/com.feaneron.Boatswain.desktop.in.in:10
 msgid "stream deck;streaming;deck;elgato;"
-msgstr "stream deck;streaming;deck;elgato;akış;yayın;"
+msgstr "stream deck;streaming;deck;elgato;akış;yayın;yayım;"
 
 #: data/com.feaneron.Boatswain.gschema.xml:7
 #: data/com.feaneron.Boatswain.gschema.xml:8
@@ -62,7 +62,7 @@ msgstr "Müzik çaları denetle"
 
 #: data/com.feaneron.Boatswain.metainfo.xml.in.in:20
 msgid "Play sound effects during your streams"
-msgstr "Akışların sırasında ses efektleri oynat"
+msgstr "Akışların sırasında ses etkileri oynat"
 
 #: data/com.feaneron.Boatswain.metainfo.xml.in.in:21
 msgid ""
@@ -389,14 +389,26 @@ msgstr "Stream Deck"
 msgid "Profile"
 msgstr "Profil"
 
-#: src/plugins/desktop/desktop-action-factory.c:38
+#: src/plugins/desktop/desktop-action-factory.c:39
+msgid "Color Picker"
+msgstr "Renk Seçici"
+
+#: src/plugins/desktop/desktop-action-factory.c:40
+msgid "Pick colors from screen"
+msgstr "Ekrandan renk seç"
+
+#: src/plugins/desktop/desktop-action-factory.c:45
 #: src/plugins/desktop/desktop-keyboard-shortcut-action.c:277
 msgid "Keyboard Shortcut"
 msgstr "Klavye Kısayolu"
 
-#: src/plugins/desktop/desktop-action-factory.c:39
+#: src/plugins/desktop/desktop-action-factory.c:46
 msgid "Trigger a keyboard shortcut"
 msgstr "Klavye kısayolunu tetikle"
+
+#: src/plugins/desktop/desktop-color-picker-action.c:204
+msgid "Copy to Clipboard"
+msgstr "Panoya Kopyala"
 
 #: src/plugins/desktop/desktop-shortcut-dialog.ui:7
 msgid "Set Shortcut"
@@ -404,7 +416,7 @@ msgstr "Kısayol Ayarla"
 
 #: src/plugins/desktop/desktop-shortcut-dialog.ui:66
 msgid "Press Esc to cancel"
-msgstr "İptal etmek için Esc’ye basınız"
+msgstr "İptal etmek için Esc’ye basın"
 
 #: src/plugins/desktop/desktop-shortcut-dialog.ui:100
 msgid "_Cancel"
@@ -559,10 +571,6 @@ msgstr "Sesi Kıs/Aç"
 msgid "Show / Hide Source"
 msgstr "Kaynağı Göster/Gizle"
 
-#: src/plugins/obs-studio/obs-connection.c:800
-msgid "Invalid password"
-msgstr "Geçersiz parola"
-
 #: src/plugins/obs-studio/obs-connection-settings.ui:8
 msgid "Connection Settings"
 msgstr "Bağlantı Ayarları"
@@ -579,7 +587,7 @@ msgstr "Bağlantı Noktası"
 msgid "Password"
 msgstr "Parola"
 
-#: src/plugins/obs-studio/obs-switch-scene-action.c:286
+#: src/plugins/obs-studio/obs-switch-scene-action.c:284
 msgid "Scene"
 msgstr "Sahne"
 
@@ -607,16 +615,16 @@ msgstr "Gizle"
 msgid "Show"
 msgstr "Göster"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:482
+#: src/plugins/obs-studio/obs-toggle-source-action.c:480
 #: src/plugins/soundboard/soundboard-play-action-prefs.ui:22
 msgid "Behavior"
 msgstr "Davranış"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:493
+#: src/plugins/obs-studio/obs-toggle-source-action.c:491
 msgid "Audio Source"
 msgstr "Ses Kaynağı"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:495
+#: src/plugins/obs-studio/obs-toggle-source-action.c:493
 msgid "Source"
 msgstr "Kaynak"
 
