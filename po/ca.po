@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: boatswain main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/boatswain/issues\n"
-"POT-Creation-Date: 2026-09-13 03:05+0000\n"
-"PO-Revision-Date: 2026-09-18 20:39+0200\n"
+"POT-Creation-Date: 2026-10-31 15:56+0000\n"
+"PO-Revision-Date: 2026-11-13 21:49+0100\n"
 "Last-Translator: \n"
 "Language-Team: Catalan <Catalan>\n"
 "Language: ca\n"
@@ -387,14 +387,26 @@ msgstr "Stream Deck"
 msgid "Profile"
 msgstr "Perfil"
 
-#: src/plugins/desktop/desktop-action-factory.c:38
+#: src/plugins/desktop/desktop-action-factory.c:39
+msgid "Color Picker"
+msgstr "Selector de color"
+
+#: src/plugins/desktop/desktop-action-factory.c:40
+msgid "Pick colors from screen"
+msgstr "Trieu colors de la pantalla"
+
+#: src/plugins/desktop/desktop-action-factory.c:45
 #: src/plugins/desktop/desktop-keyboard-shortcut-action.c:277
 msgid "Keyboard Shortcut"
 msgstr "Drecera de teclat"
 
-#: src/plugins/desktop/desktop-action-factory.c:39
+#: src/plugins/desktop/desktop-action-factory.c:46
 msgid "Trigger a keyboard shortcut"
 msgstr "Activeu una drecera de teclat"
+
+#: src/plugins/desktop/desktop-color-picker-action.c:204
+msgid "Copy to Clipboard"
+msgstr "Copia al porta-retalls"
 
 #: src/plugins/desktop/desktop-shortcut-dialog.ui:7
 msgid "Set Shortcut"
@@ -557,10 +569,6 @@ msgstr "Commuta el silenci"
 msgid "Show / Hide Source"
 msgstr "Mostra / Amaga la font"
 
-#: src/plugins/obs-studio/obs-connection.c:800
-msgid "Invalid password"
-msgstr "Contrasenya no vàlida"
-
 #: src/plugins/obs-studio/obs-connection-settings.ui:8
 msgid "Connection Settings"
 msgstr "Paràmetres de la connexió"
@@ -577,7 +585,7 @@ msgstr "Port"
 msgid "Password"
 msgstr "Contrasenya"
 
-#: src/plugins/obs-studio/obs-switch-scene-action.c:286
+#: src/plugins/obs-studio/obs-switch-scene-action.c:284
 msgid "Scene"
 msgstr "Escena"
 
@@ -605,16 +613,16 @@ msgstr "Amaga"
 msgid "Show"
 msgstr "Mostra"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:482
+#: src/plugins/obs-studio/obs-toggle-source-action.c:480
 #: src/plugins/soundboard/soundboard-play-action-prefs.ui:22
 msgid "Behavior"
 msgstr "Comportament"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:493
+#: src/plugins/obs-studio/obs-toggle-source-action.c:491
 msgid "Audio Source"
 msgstr "Font d'àudio"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:495
+#: src/plugins/obs-studio/obs-toggle-source-action.c:493
 msgid "Source"
 msgstr "Font"
 
@@ -697,3 +705,6 @@ msgstr "Volum"
 #: src/plugins/soundboard/soundboard.plugin.desktop.in:2
 msgid "Soundboard"
 msgstr "Taula de sons"
+
+#~ msgid "Invalid password"
+#~ msgstr "Contrasenya no vàlida"
