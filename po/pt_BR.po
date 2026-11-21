@@ -7,23 +7,23 @@
 # Alex Jr <alexalencarjr@outlook.com>, 2023.
 # Filipe Motta <luizfilipemotta@gmail.com>, 2024.
 # Rafael Fontenelle <rafaelff@gnome.org>, 2022-2025.
-# Álvaro Burns <>, 2025.
 # Juliano de Souza Camargo <julianosc@pm.me>, 2024-2026.
+# Álvaro Burns <(null)>, 2025-2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: boatswain\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/boatswain/issues\n"
-"POT-Creation-Date: 2026-09-05 15:31+0000\n"
-"PO-Revision-Date: 2026-09-07 16:04-0300\n"
-"Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
+"POT-Creation-Date: 2026-10-31 15:56+0000\n"
+"PO-Revision-Date: 2026-11-14 13:40-0300\n"
+"Last-Translator: Álvaro Burns <\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Gtranslator 50.0\n"
+"X-Generator: Gtranslator 51.0\n"
 "X-DL-Lang: pt_BR\n"
 "X-DL-Module: boatswain\n"
 "X-DL-Branch: main\n"
@@ -161,7 +161,7 @@ msgstr "Feaneron Hangar Mild"
 msgid "Feaneron Hangar XL"
 msgstr "Feaneron Hangar XL"
 
-#: lib/bs-device.c:366
+#: lib/bs-device.c:314
 msgid "Default"
 msgstr "Padrão"
 
@@ -188,15 +188,15 @@ msgstr ""
 "Boatswain precisa ser executado em segundo plano para detectar e executar "
 "ações do Stream Deck."
 
-#: src/bs-button-editor.c:327
+#: src/bs-button-editor.c:297
 msgid "All supported formats"
 msgstr "Todos os formatos suportados"
 
-#: src/bs-button-editor.c:336
+#: src/bs-button-editor.c:306
 msgid "Select icon"
 msgstr "Selecionar ícone"
 
-#: src/bs-button-editor.c:337
+#: src/bs-button-editor.c:307
 #: src/plugins/network/network-http-action-prefs.c:147
 msgid "Open"
 msgstr "Abrir"
@@ -399,14 +399,26 @@ msgstr "Stream Deck"
 msgid "Profile"
 msgstr "Perfil"
 
-#: src/plugins/desktop/desktop-action-factory.c:38
+#: src/plugins/desktop/desktop-action-factory.c:39
+msgid "Color Picker"
+msgstr "Seletor de cores"
+
+#: src/plugins/desktop/desktop-action-factory.c:40
+msgid "Pick colors from screen"
+msgstr "Selecione uma cor da tela"
+
+#: src/plugins/desktop/desktop-action-factory.c:45
 #: src/plugins/desktop/desktop-keyboard-shortcut-action.c:277
 msgid "Keyboard Shortcut"
 msgstr "Atalhos de teclado"
 
-#: src/plugins/desktop/desktop-action-factory.c:39
+#: src/plugins/desktop/desktop-action-factory.c:46
 msgid "Trigger a keyboard shortcut"
 msgstr "Aciona um atalho de teclado"
+
+#: src/plugins/desktop/desktop-color-picker-action.c:204
+msgid "Copy to Clipboard"
+msgstr "Copiar para área de transferência"
 
 #: src/plugins/desktop/desktop-shortcut-dialog.ui:7
 msgid "Set Shortcut"
@@ -569,10 +581,6 @@ msgstr "Ativar / Desativar mudo"
 msgid "Show / Hide Source"
 msgstr "Mostrar / Ocultar fonte"
 
-#: src/plugins/obs-studio/obs-connection.c:800
-msgid "Invalid password"
-msgstr "Senha inválida"
-
 #: src/plugins/obs-studio/obs-connection-settings.ui:8
 msgid "Connection Settings"
 msgstr "Configurações de conexão"
@@ -589,7 +597,7 @@ msgstr "Porta"
 msgid "Password"
 msgstr "Senha"
 
-#: src/plugins/obs-studio/obs-switch-scene-action.c:286
+#: src/plugins/obs-studio/obs-switch-scene-action.c:284
 msgid "Scene"
 msgstr "Cena"
 
@@ -617,16 +625,16 @@ msgstr "Ocultar"
 msgid "Show"
 msgstr "Mostrar"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:482
+#: src/plugins/obs-studio/obs-toggle-source-action.c:480
 #: src/plugins/soundboard/soundboard-play-action-prefs.ui:22
 msgid "Behavior"
 msgstr "Comportamento"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:493
+#: src/plugins/obs-studio/obs-toggle-source-action.c:491
 msgid "Audio Source"
 msgstr "Fonte de áudio"
 
-#: src/plugins/obs-studio/obs-toggle-source-action.c:495
+#: src/plugins/obs-studio/obs-toggle-source-action.c:493
 msgid "Source"
 msgstr "Fonte"
 
@@ -709,6 +717,9 @@ msgstr "Volume"
 #: src/plugins/soundboard/soundboard.plugin.desktop.in:2
 msgid "Soundboard"
 msgstr "Mesa de som"
+
+#~ msgid "Invalid password"
+#~ msgstr "Senha inválida"
 
 #~ msgid "Stream Deck +"
 #~ msgstr "Stream Deck +"
