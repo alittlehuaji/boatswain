@@ -1,0 +1,716 @@
+# Polish translation for boatswain.
+# Copyright (C) 2026 boatswain's COPYRIGHT HOLDER
+# This file is distributed under the same license as the boatswain package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Kitki30 <kitki30@kitki30.com>, 2026.
+# Marcel Mrówka <micro.mail88@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: boatswain main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/boatswain/issues\n"
+"POT-Creation-Date: 2026-10-31 15:56+0000\n"
+"PO-Revision-Date: 2026-12-16 15:40+0100\n"
+"Last-Translator: Marcel Mrówka <micro.mail88@gmail.com>\n"
+"Language-Team: Polish <https://l10n.gnome.org/teams/pl/>\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2);\n"
+"X-DL-VCS-Web: https://gitlab.gnome.org/World/boatswain\n"
+"X-DL-Lang: pl\n"
+"X-DL-Module: boatswain\n"
+"X-DL-Branch: main\n"
+"X-DL-Domain: po\n"
+"X-DL-State: Translating\n"
+"X-Generator: Gtranslator 51.0\n"
+
+#: data/com.feaneron.Boatswain.desktop.in.in:2
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:6
+msgid "Boatswain"
+msgstr "Boatswain"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/com.feaneron.Boatswain.desktop.in.in:10
+msgid "stream deck;streaming;deck;elgato;"
+msgstr ""
+"stream deck;streaming;streamowanie;trasminsja;transmitowanie;deck;elgato;"
+
+#: data/com.feaneron.Boatswain.gschema.xml:7
+#: data/com.feaneron.Boatswain.gschema.xml:8
+msgid "Restore token for the desktop controller"
+msgstr "Token odzyskiwania kontrolera pulpitu"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:12
+msgid "Control your Elgato Stream Decks"
+msgstr "Steruj swoimi Stream deckami Elgato"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:14
+msgid "Boatswain allows you to control Elgato Stream Deck devices."
+msgstr "Boatswain umożliwia sterowanie urządzeniami Elgato Stream Deck."
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:15
+msgid "With Boatswain you will be able to:"
+msgstr "Za pomocą Boatswain można:"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:17
+msgid "Organize your actions in pages and profiles"
+msgstr "Organizować swoje działania w strony i profile"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:18
+msgid "Set custom icons to actions"
+msgstr "Ustawiać niestandardowe ikony działań"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:19
+msgid "Control your music player"
+msgstr "Sterować swoim odtwarzaczem muzyki"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:20
+msgid "Play sound effects during your streams"
+msgstr "Odtwarzać efekty dźwiękowe podczas swoich transmisji na żywo"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:21
+msgid ""
+"Control OBS Studio using Stream Deck (requires the obs-websocket extension)"
+msgstr ""
+"Sterować OBS Studio używając Stream Decka (wymaga rozszerzenia obs-websocket)"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:22
+msgid "Send network requests"
+msgstr "Wysyłać rządania sieciowe"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:23
+msgid "Keep track of your gaming score"
+msgstr "Śledzić swoje wyniki gry"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:24
+msgid "Open files and launch applications"
+msgstr "Otwierać pliki i aplikacje"
+
+#: data/com.feaneron.Boatswain.metainfo.xml.in.in:28
+msgid "Georges Basile Stavracas Neto"
+msgstr "Georges Basile Stavracas Neto"
+
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Elgato translates their product names on your locale.
+#.
+#: lib/devices/elgato/elgato-stream-deck-mini.c:223
+msgid "Elgato Stream Deck Mini"
+msgstr "Elgato Stream Deck Mini"
+
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Elgato translates their product names on your locale.
+#.
+#: lib/devices/elgato/elgato-stream-deck-mk2.c:73
+msgid "Elgato Stream Deck MK.2"
+msgstr "Elgato Stream Deck MK.2"
+
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Elgato translates their product names on your locale.
+#.
+#: lib/devices/elgato/elgato-stream-deck-neo.c:72
+msgid "Elgato Stream Deck Neo"
+msgstr "Elgato Stream Deck Neo"
+
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Elgato translates their product names on your locale.
+#.
+#: lib/devices/elgato/elgato-stream-deck-original.c:250
+#: lib/devices/elgato/elgato-stream-deck-original-v2.c:73
+msgid "Elgato Stream Deck"
+msgstr "Elgato Stream Deck"
+
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Elgato translates their product names on your locale.
+#.
+#: lib/devices/elgato/elgato-stream-deck-pedal.c:92
+msgid "Elgato Stream Deck Pedal"
+msgstr "Elgato Stream Deck Pedal"
+
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Elgato translates their product names on your locale.
+#.
+#: lib/devices/elgato/elgato-stream-deck-plus.c:384
+msgid "Elgato Stream Deck Plus"
+msgstr "Elgato Stream Deck Plus"
+
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Elgato translates their product names on your locale.
+#.
+#: lib/devices/elgato/elgato-stream-deck-xl.c:73
+msgid "Elgato Stream Deck XL"
+msgstr "Elgato Stream Deck XL"
+
+#. Translators: this is a product name. In most cases, it is not translated.
+#. * Please verify if Razer translates their product names on your locale.
+#.
+#: lib/devices/loupedeck/razer-stream-controller-x.c:168
+msgid "Razer Stream Controller X"
+msgstr "Razer Stream Controller X"
+
+#: lib/devices/mock/mock-device.c:108
+msgid "Feaneron Hangar Mild"
+msgstr "Feaneron Hangar Mild"
+
+#: lib/devices/mock/mock-device.c:125
+msgid "Feaneron Hangar XL"
+msgstr "Feaneron Hangar XL"
+
+#: lib/bs-device.c:314
+msgid "Default"
+msgstr "Domyślny"
+
+#: lib/bs-profile.c:185
+msgid "Unnamed profile"
+msgstr "Profil bez nazwy"
+
+#: src/bs-application.c:48
+msgid "Enable debug messages"
+msgstr "Wiadomości debugowania"
+
+#: src/bs-application.c:85
+#, c-format
+msgid "Connected to %d device"
+msgid_plural "Connected to %d devices"
+msgstr[0] "Połączono do %d urządzenia"
+msgstr[1] "Połączono do %d urządzeń"
+msgstr[2] "Połączono do %d urządzeń"
+
+#: src/bs-application.c:137
+msgid ""
+"Boatswain needs to run in background to detect and execute Stream Deck "
+"actions."
+msgstr ""
+"Botswain musi działać w tle, aby wykrywać i wykonywać działania Stream Decka."
+
+#: src/bs-button-editor.c:297
+msgid "All supported formats"
+msgstr "Wszystkie wspierane formaty"
+
+#: src/bs-button-editor.c:306
+msgid "Select icon"
+msgstr "Wybierz ikonę"
+
+#: src/bs-button-editor.c:307
+#: src/plugins/network/network-http-action-prefs.c:147
+msgid "Open"
+msgstr "Otwórz"
+
+#: src/bs-button-editor.ui:13
+msgid "Button Properties"
+msgstr "Właściwości przycisku"
+
+#: src/bs-button-editor.ui:189
+msgid "Name"
+msgstr "Nazwa"
+
+#: src/bs-button-editor.ui:196
+msgid "Background Color"
+msgstr "Kolor tła"
+
+#: src/bs-button-editor.ui:232 src/bs-touchscreen-slot-editor.ui:63
+msgid "Select Action"
+msgstr "Wybierz działanie"
+
+#: src/bs-button-editor.ui:250 src/bs-touchscreen-slot-editor.ui:81
+msgid "Remove Action"
+msgstr "Usuń działanie"
+
+#: src/bs-button-editor.ui:272 src/bs-touchscreen-slot-editor.ui:103
+#: src/plugins/default/default-multi-action-editor.ui:67
+msgid "Actions"
+msgstr "Działania"
+
+#: src/bs-device-editor.ui:65
+msgid "Select a button"
+msgstr "Wybierz przycisk"
+
+#: src/bs-profile-row.ui:8 src/bs-profile-row.ui:87
+msgid "Rename"
+msgstr "Zmień nazwę"
+
+#: src/bs-profile-row.ui:14
+msgid "Move up"
+msgstr "Przenieś w górę"
+
+#: src/bs-profile-row.ui:18
+msgid "Move down"
+msgstr "Przenieś w dół"
+
+#: src/bs-profile-row.ui:24
+msgid "Delete"
+msgstr "Usuń"
+
+#. Adwaita
+#: src/bs-touchscreen-background-dialog.c:63
+#: src/bs-touchscreen-background-dialog.ui:44
+msgid "Adwaita"
+msgstr "Adwaita"
+
+#: src/bs-touchscreen-background-dialog.c:64
+msgid "Glass"
+msgstr "Glass"
+
+#: src/bs-touchscreen-background-dialog.c:65
+msgid "Oh Sheet!"
+msgstr "Oh Sheet!"
+
+#: src/bs-touchscreen-background-dialog.c:66
+msgid "Pills"
+msgstr "Pills"
+
+#: src/bs-touchscreen-background-dialog.c:67
+msgid "Swoosh"
+msgstr "Swoosh"
+
+#: src/bs-touchscreen-background-dialog.ui:28
+#: src/bs-touchscreen-background-dialog.ui:29
+msgid "No Background"
+msgstr "Bez tła"
+
+#: src/bs-touchscreen-slot-editor.ui:14
+msgid "Touchscreen Properties"
+msgstr "Właściwości ekranu dotykowego"
+
+#: src/bs-touchscreen-slot-editor.ui:33
+msgid "Touchscreen"
+msgstr "Ekran dotykowy"
+
+#: src/bs-touchscreen-slot-editor.ui:51 src/bs-touchscreen-slot-editor.ui:58
+msgid "Action"
+msgstr "Działanie"
+
+#: src/bs-window.ui:38
+msgid "No Stream Deck Found"
+msgstr "Nie znaleziono Stream Decka"
+
+#: src/bs-window.ui:39
+msgid "Plug in a Stream Deck device to use it"
+msgstr "Podłącz Stream Decka, aby go używać"
+
+#: src/bs-window.ui:155
+msgid "New profile…"
+msgstr "Nowy profil..."
+
+#: src/bs-window.ui:180 src/plugins/default/default-action-factory.c:53
+msgid "Brightness"
+msgstr "Jasność"
+
+#: src/bs-window.ui:216
+msgid "Firmware"
+msgstr "Oprogramowanie sprzętowe"
+
+#: src/bs-window.ui:275
+msgid "_Keyboard Shortcuts"
+msgstr "Skróty _klawiszowe"
+
+#: src/bs-window.ui:279
+msgid "_About Boatswain"
+msgstr "O _aplikacji"
+
+#: src/bs-window.ui:283
+msgid "_Quit"
+msgstr "_Wyjdź"
+
+#: src/shortcuts-dialog.ui:6
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Ogólne"
+
+#: src/shortcuts-dialog.ui:9
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Wyświetlenie skrótów"
+
+#: src/shortcuts-dialog.ui:15
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Zakończenie działania"
+
+#: src/plugins/default/default-action-factory.c:41
+msgid "Folder"
+msgstr "Folder"
+
+#: src/plugins/default/default-action-factory.c:47
+msgid "Switch Profile"
+msgstr "Przełącz profil"
+
+#: src/plugins/default/default-action-factory.c:59
+msgid "Multiple Actions"
+msgstr "Wiele działań"
+
+#: src/plugins/default/default-action-factory.c:65
+msgid "Go Up"
+msgstr "Przejdź w górę"
+
+#. Translators: "Constant" as in "Constant value of brightness"
+#: src/plugins/default/default-brightness-action.c:141
+msgid "Constant"
+msgstr "Stała"
+
+#: src/plugins/default/default-brightness-action.c:142
+msgid "Increase"
+msgstr "Zwiększ"
+
+#: src/plugins/default/default-brightness-action.c:143
+msgid "Decrease"
+msgstr "Zmniejsz"
+
+#: src/plugins/default/default-brightness-action.c:146
+msgid "Mode"
+msgstr "Tryb"
+
+#: src/plugins/default/default-brightness-action.c:153
+msgid "Value"
+msgstr "Wartość"
+
+#: src/plugins/default/default-multi-action-editor.c:303
+#: src/plugins/default/default-multi-action-row.c:141
+msgid "Delay"
+msgstr "Opóźnienie"
+
+#: src/plugins/default/default-multi-action-editor.ui:31
+msgid "Add action"
+msgstr "Dodaj działanie"
+
+#: src/plugins/default/default-multi-action-editor.ui:49
+msgid "Add Action"
+msgstr "Dodaj działanie"
+
+#: src/plugins/default/default-multi-action-editor.ui:73
+msgid "Others"
+msgstr "Inne"
+
+#: src/plugins/default/default-multi-action-editor.ui:83
+msgid "Settings"
+msgstr "Ustawienia"
+
+#: src/plugins/default/default-switch-profile-action.c:264
+#: src/plugins/default/default.plugin.desktop.in:2
+msgid "Stream Deck"
+msgstr "Stream Deck"
+
+#: src/plugins/default/default-switch-profile-action.c:287
+msgid "Profile"
+msgstr "Profil"
+
+#: src/plugins/desktop/desktop-action-factory.c:39
+msgid "Color Picker"
+msgstr "Wybierak kolorów"
+
+#: src/plugins/desktop/desktop-action-factory.c:40
+msgid "Pick colors from screen"
+msgstr "Pobierz kolory z ekranu"
+
+#: src/plugins/desktop/desktop-action-factory.c:45
+#: src/plugins/desktop/desktop-keyboard-shortcut-action.c:277
+msgid "Keyboard Shortcut"
+msgstr "Skrót klawiszowy"
+
+#: src/plugins/desktop/desktop-action-factory.c:46
+msgid "Trigger a keyboard shortcut"
+msgstr "Uruchom skrót klawiszowy"
+
+#: src/plugins/desktop/desktop-color-picker-action.c:204
+msgid "Copy to Clipboard"
+msgstr "Skopiuj do schowka"
+
+#: src/plugins/desktop/desktop-shortcut-dialog.ui:7
+msgid "Set Shortcut"
+msgstr "Ustaw skrót"
+
+#: src/plugins/desktop/desktop-shortcut-dialog.ui:66
+msgid "Press Esc to cancel"
+msgstr "Naciśnij Esc, aby anulować"
+
+#: src/plugins/desktop/desktop-shortcut-dialog.ui:100
+msgid "_Cancel"
+msgstr "_Anuluj"
+
+#: src/plugins/desktop/desktop-shortcut-dialog.ui:109
+msgid "_Set"
+msgstr "_Ustaw"
+
+#: src/plugins/desktop/desktop.plugin.desktop.in:2
+msgid "Desktop"
+msgstr "Pulpit"
+
+#: src/plugins/gaming/gaming.js:37
+msgid "Score"
+msgstr "Wynik"
+
+#: src/plugins/gaming/gaming.js:38
+msgid "Keep track of your score. Reset with a long press."
+msgstr "Śledź swój wynik. Resetuj długim naciśnięciem."
+
+#: src/plugins/gaming/gaming.plugin.desktop.in:2
+msgid "Gaming"
+msgstr "Granie"
+
+#: src/plugins/gaming/score.js:39
+msgid "score.txt"
+msgstr "wynik.txt"
+
+#. Restore score
+#: src/plugins/gaming/score.js:352
+msgid "Restore Score"
+msgstr "Przywróć wynik"
+
+#: src/plugins/gaming/score.js:371
+msgid "Text Color"
+msgstr "Kolor tekstu"
+
+#: src/plugins/gaming/score.js:384
+msgid "Save to File"
+msgstr "Zapisz do pliku"
+
+#: src/plugins/gaming/score.js:385
+msgid ""
+"Save score to a text file. Other apps such as OBS Studio may read from it."
+msgstr ""
+"Zapisz wynik do pliku tekstowego. Inne aplikacje takie jak OBS Studio mogą z "
+"niego czytać."
+
+#: src/plugins/gaming/score.js:394
+#: src/plugins/launcher/launcher-open-file-action.c:213
+#: src/plugins/network/network-http-action-prefs.ui:61
+#: src/plugins/soundboard/soundboard-play-action-prefs.ui:8
+msgid "File"
+msgstr "Plik"
+
+#: src/plugins/gaming/score.js:413
+msgid "Text File (.txt)"
+msgstr "Plik tekstowy (.txt)"
+
+#: src/plugins/launcher/launcher-action-factory.c:39
+msgid "Launch Application"
+msgstr "Uruchom aplikację"
+
+#: src/plugins/launcher/launcher-action-factory.c:45
+msgid "Open File"
+msgstr "Otwórz plik"
+
+#: src/plugins/launcher/launcher-action-factory.c:51
+msgid "Open URL"
+msgstr "Otwórz adres URL"
+
+#: src/plugins/launcher/launcher-launch-preferences.ui:8
+msgid "Choose Application"
+msgstr "Wybierz aplikację"
+
+#: src/plugins/launcher/launcher-open-file-action.c:68
+msgid "No file selected"
+msgstr "Nie wybrano pliku"
+
+#: src/plugins/launcher/launcher-open-file-action.c:156
+msgid "Select File"
+msgstr "Wybierz plik"
+
+#: src/plugins/launcher/launcher-open-url-action.c:108
+msgid "URL"
+msgstr "Adres URL"
+
+#: src/plugins/launcher/launcher.plugin.desktop.in:2
+msgid "Launcher"
+msgstr "Launcher"
+
+#: src/plugins/network/network-action-factory.c:39
+msgid "HTTP Request"
+msgstr "Rządanie HTTP"
+
+#: src/plugins/network/network-action-factory.c:40
+msgid "Send GET and POST requests to a webserver"
+msgstr "Wysyłaj rządania GET i POST do serwera"
+
+#: src/plugins/network/network-http-action-prefs.c:146
+msgid "Select payload file"
+msgstr "Wybierz plik payloadu"
+
+#: src/plugins/network/network-http-action-prefs.ui:14
+msgid "URI"
+msgstr "Adres URI"
+
+#: src/plugins/network/network-http-action-prefs.ui:22
+msgid "Method"
+msgstr "Metoda"
+
+#: src/plugins/network/network-http-action-prefs.ui:45
+msgid "Payload source"
+msgstr "Źródło payloadu"
+
+#: src/plugins/network/network-http-action-prefs.ui:82
+msgid "Edit payload"
+msgstr "Edytuj payloadu"
+
+#: src/plugins/network/network-http-action-prefs.ui:99
+msgid "HTTP Request Payload"
+msgstr "Payload rządania HTTP"
+
+#: src/plugins/network/network.plugin.desktop.in:2
+msgid "Network"
+msgstr "Sieć"
+
+#: src/plugins/obs-studio/obs-action-factory.c:44
+msgid "Switch Scene"
+msgstr "Zmień scenę"
+
+#. Translators: "Record" is a verb here
+#: src/plugins/obs-studio/obs-action-factory.c:51
+msgid "Record"
+msgstr "Nagrywaj"
+
+#. Translators: "Stream" is a verb here
+#: src/plugins/obs-studio/obs-action-factory.c:58
+msgid "Stream"
+msgstr "Transmituj"
+
+#: src/plugins/obs-studio/obs-action-factory.c:64
+msgid "Virtual Camera"
+msgstr "Wirtualna kamera"
+
+#: src/plugins/obs-studio/obs-action-factory.c:70
+msgid "Toggle Mute"
+msgstr "Przełącz wyciszenie"
+
+#: src/plugins/obs-studio/obs-action-factory.c:76
+msgid "Show / Hide Source"
+msgstr "Wyświetl / ukryj źródło"
+
+#: src/plugins/obs-studio/obs-connection-settings.ui:8
+msgid "Connection Settings"
+msgstr "Ustawienia połączenia"
+
+#: src/plugins/obs-studio/obs-connection-settings.ui:12
+msgid "Host"
+msgstr "Host"
+
+#: src/plugins/obs-studio/obs-connection-settings.ui:20
+msgid "Port"
+msgstr "Port"
+
+#: src/plugins/obs-studio/obs-connection-settings.ui:45
+msgid "Password"
+msgstr "Hasło"
+
+#: src/plugins/obs-studio/obs-switch-scene-action.c:284
+msgid "Scene"
+msgstr "Scena"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:123
+msgid "Toggle mute"
+msgstr "Przełącz wyciszenie"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:124
+msgid "Mute"
+msgstr "Wycisz"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:125
+msgid "Unmute"
+msgstr "Odcisz"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:129
+msgid "Toggle visibility"
+msgstr "Przełącz widoczność"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:130
+msgid "Hide"
+msgstr "Ukryj"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:131
+msgid "Show"
+msgstr "Wyświetl"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:480
+#: src/plugins/soundboard/soundboard-play-action-prefs.ui:22
+msgid "Behavior"
+msgstr "Zachowanie"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:491
+msgid "Audio Source"
+msgstr "Źródło dźwięku"
+
+#: src/plugins/obs-studio/obs-toggle-source-action.c:493
+msgid "Source"
+msgstr "Źródło"
+
+#: src/plugins/obs-studio/obs-studio.plugin.desktop.in:2
+msgid "OBS Studio"
+msgstr "OBS Studio"
+
+#: src/plugins/soundboard/soundboard-action-factory.c:40
+msgid "Music Player"
+msgstr "Odtwarzacz muzyki"
+
+#: src/plugins/soundboard/soundboard-action-factory.c:41
+msgid "Control the active music player"
+msgstr "Kontroluj aktywny odtwarzacz muzyki"
+
+#: src/plugins/soundboard/soundboard-action-factory.c:46
+msgid "Play Audio"
+msgstr "Odtwórz dźwięk"
+
+#: src/plugins/soundboard/soundboard-mpris-action.c:201
+msgid "Next"
+msgstr "Następny"
+
+#: src/plugins/soundboard/soundboard-mpris-action.c:202
+msgid "Pause"
+msgstr "Wtrzymaj"
+
+#: src/plugins/soundboard/soundboard-mpris-action.c:203
+msgid "Play"
+msgstr "Odtwarzaj"
+
+#: src/plugins/soundboard/soundboard-mpris-action.c:204
+msgid "Previous"
+msgstr "Poprzedni"
+
+#: src/plugins/soundboard/soundboard-mpris-action.c:205
+msgid "Stop"
+msgstr "Zatrzymaj"
+
+#: src/plugins/soundboard/soundboard-mpris-action.c:206
+msgid "Play / Pause"
+msgstr "Odtwarzaj / Wstrzymaj"
+
+#: src/plugins/soundboard/soundboard-mpris-action.c:209
+msgid "Playback Action"
+msgstr "Działanie odtwarzania"
+
+#: src/plugins/soundboard/soundboard-play-action-prefs.c:96
+msgid "Audio Files"
+msgstr "Pliki dźwiękowe"
+
+#: src/plugins/soundboard/soundboard-play-action-prefs.c:103
+msgid "Select audio file"
+msgstr "Wybierz plik dźwiękowy"
+
+#: src/plugins/soundboard/soundboard-play-action-prefs.ui:27
+msgid "Play / Stop"
+msgstr "Odtwarzaj / Zatrzymaj"
+
+#: src/plugins/soundboard/soundboard-play-action-prefs.ui:28
+msgid "Play / Overlap"
+msgstr "Odtwarzaj / Nakładaj"
+
+#: src/plugins/soundboard/soundboard-play-action-prefs.ui:29
+msgid "Play / Restart"
+msgstr "Odtwarzaj / Zresetuj"
+
+#: src/plugins/soundboard/soundboard-play-action-prefs.ui:30
+msgid "Loop / Stop"
+msgstr "Zapętlaj / Zatrzymaj"
+
+#: src/plugins/soundboard/soundboard-play-action-prefs.ui:31
+msgid "Press & Hold"
+msgstr "Naciśnij i przytrzymaj"
+
+#: src/plugins/soundboard/soundboard-play-action-prefs.ui:40
+msgid "Volume"
+msgstr "Głośność"
+
+#: src/plugins/soundboard/soundboard.plugin.desktop.in:2
+msgid "Soundboard"
+msgstr "Panel dźwięków"
