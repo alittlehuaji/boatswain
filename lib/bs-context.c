@@ -82,8 +82,11 @@ bs_context_dispose (GObject *object)
   BsContext *self = (BsContext *)object;
 
   g_clear_object (&self->desktop_controller);
-  g_clear_object (&self->action_factories_set);
+  /* Devices save their profiles while being disposed. Their actions keep a
+   * non-owning pointer to the factory that created them, so release devices
+   * before releasing the action factories. */
   g_clear_object (&self->device_manager);
+  g_clear_object (&self->action_factories_set);
 
   G_OBJECT_CLASS (bs_context_parent_class)->dispose (object);
 }

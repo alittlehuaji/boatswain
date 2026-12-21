@@ -54,6 +54,7 @@ typedef struct
 typedef struct
 {
   int usb_device_fd;
+  int hid_interface;
   hid_device *handle;
 
   GSource *poll_source;
@@ -73,6 +74,7 @@ G_DEFINE_QUARK (ElgatoStreamDeck, elgato_stream_deck_error);
 enum {
   PROP_0,
   PROP_USB_DEVICE_FD,
+  PROP_HID_INTERFACE,
   N_PROPS,
 };
 
@@ -233,8 +235,7 @@ elgato_stream_deck_initable_init (GInitable     *initable,
   BS_ENTRY;
 
   g_assert (priv->usb_device_fd != -1);
-
-  priv->handle = hid_libusb_wrap_sys_device (priv->usb_device_fd, -1);
+  priv->handle = hid_libusb_wrap_sys_device (priv->usb_device_fd, priv->hid_interface);
 
   if (!priv->handle)
     {
@@ -350,6 +351,10 @@ elgato_stream_deck_set_property (GObject      *object,
       priv->usb_device_fd = g_value_get_int (value);
       break;
 
+    case PROP_HID_INTERFACE:
+      priv->hid_interface = g_value_get_int (value);
+      break;
+
     default:
       G_OBJECT_WARN_INVALID_PROPERTY_ID (object, prop_id, pspec);
     }
@@ -375,12 +380,22 @@ elgato_stream_deck_class_init (ElgatoStreamDeckClass *klass)
                                                      -1,
                                                      G_PARAM_WRITABLE | G_PARAM_CONSTRUCT_ONLY | G_PARAM_STATIC_STRINGS);
 
+  properties[PROP_HID_INTERFACE] = g_param_spec_int ("hid-interface", NULL, NULL,
+                                                     -1,
+                                                     255,
+                                                     -1,
+                                                     G_PARAM_WRITABLE | G_PARAM_CONSTRUCT_ONLY | G_PARAM_STATIC_STRINGS);
+
   g_object_class_install_properties (object_class, N_PROPS, properties);
 }
 
 static void
 elgato_stream_deck_init (ElgatoStreamDeck *self)
 {
+  ElgatoStreamDeckPrivate *priv = elgato_stream_deck_get_instance_private (self);
+
+  priv->usb_device_fd = -1;
+  priv->hid_interface = -1;
 }
 
 hid_device *

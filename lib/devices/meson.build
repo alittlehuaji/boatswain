@@ -13,6 +13,7 @@ libboatswain_devices_libs = []
 libboatswain_devices_confs = []
 
 subdir('elgato')
+subdir('mirabox')
 subdir('loupedeck')
 subdir('mock')
 

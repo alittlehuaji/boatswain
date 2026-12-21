@@ -1,0 +1,12 @@
+[Plugin]
+Name = MiraBox
+Module = mirabox
+Description = Integrate with MiraBox M18 devices
+Icon=dialpad-symbolic
+Authors = Boatswain maintainers
+Copyright = Copyleft © The Boatswain maintainers
+Builtin = true
+License = GPL
+Loader = C
+Embedded = mirabox_plugin_register_types
+Depends =
