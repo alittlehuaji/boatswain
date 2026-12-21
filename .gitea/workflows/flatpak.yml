@@ -1,0 +1,40 @@
+name: Flatpak build
+
+on:
+  push:
+    branches:
+      - m18
+  pull_request:
+    branches:
+      - m18
+  workflow_dispatch:
+
+jobs:
+  build-flatpak:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Install Flatpak build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes flatpak flatpak-builder
+
+      - name: Add GNOME Nightly repository
+        run: |
+          flatpak remote-add --user --if-not-exists gnome-nightly https://nightly.gnome.org/gnome-nightly.flatpakrepo
+
+      - name: Build Flatpak bundle
+        run: |
+          flatpak-builder --user --install-deps-from=gnome-nightly --repo=repo --force-clean build-dir build-aux/com.feaneron.Boatswain.Devel.json
+          flatpak build-bundle repo boatswain-${{ github.sha }}-x86_64.flatpak com.feaneron.Boatswain.Devel --runtime-repo=https://nightly.gnome.org/gnome-nightly.flatpakrepo
+
+      - name: Upload Flatpak bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: boatswain-flatpak-x86_64
+          path: boatswain-${{ github.sha }}-x86_64.flatpak
+          if-no-files-found: error
