@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - m18
+    tags:
+      - '**'
   pull_request:
     branches:
       - m18
@@ -46,3 +48,26 @@ jobs:
           name: boatswain-flatpak-${{ matrix.architecture }}
           path: boatswain-${{ github.sha }}-${{ matrix.architecture }}.flatpak
           if-no-files-found: error
+
+  publish-release:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: build-flatpak
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download Flatpak bundles
+        uses: actions/download-artifact@v4
+        with:
+          pattern: boatswain-flatpak-*
+          merge-multiple: true
+
+      - name: Create release and upload bundles
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" \
+            --title "Boatswain ${GITHUB_REF_NAME}" \
+            --generate-notes \
+            boatswain-${GITHUB_SHA}-x86_64.flatpak \
+            boatswain-${GITHUB_SHA}-aarch64.flatpak
