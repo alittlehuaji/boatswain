@@ -1,0 +1,72 @@
+name: Build and Package
+
+on:
+  push:
+    tags:
+      - '**'
+  workflow_dispatch:
+
+jobs:
+  build-appimage:
+    name: Build AppImage (${{ matrix.arch }})
+    permissions:
+      contents: read
+    runs-on: ${{ matrix.runs-on }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runs-on: ubuntu-latest
+            arch: x86_64
+          - runs-on: ubuntu-24.04-arm
+            arch: aarch64
+    container: ghcr.io/pkgforge-dev/archlinux:latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Preparing Container
+        uses: pkgforge-dev/anylinux-setup-action@v1
+
+      - name: Build AppImage
+        run: sh scripts/make-anyimage.sh
+
+      - name: Upload AppImage artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: boatswain-appimage-${{ matrix.arch }}
+          path: build-anyimage/dist/*.AppImage
+          if-no-files-found: error
+
+      - name: Upload zsync artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: boatswain-zsync-${{ matrix.arch }}
+          path: build-anyimage/dist/*.AppImage.zsync
+          if-no-files-found: error
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: [build-appimage]
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: boatswain-*
+          merge-multiple: true
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "${GITHUB_REF_NAME}" >/dev/null 2>&1; then
+            gh release upload "${GITHUB_REF_NAME}" *.AppImage *.AppImage.zsync --clobber
+          else
+            gh release create "${GITHUB_REF_NAME}" \
+              --title "Boatswain ${GITHUB_REF_NAME}" \
+              --generate-notes \
+              *.AppImage *.AppImage.zsync
+          fi
